@@ -1,8 +1,11 @@
 The manual is under construction.
 
-* Forward model translation
-* Backward model translation
-* Model integration
-* Consistency checking
-* Model synchronisation
-   * Forward propagation
+1. Forward model translation
+2. Backward model translation
+3. Model integration
+4. Consistency checking
+5. Model synchronisation
+   * State based forward propagation
+   * State based backward propagation
+   * Delta based forward propagation
+   * Delta based backward propagation
