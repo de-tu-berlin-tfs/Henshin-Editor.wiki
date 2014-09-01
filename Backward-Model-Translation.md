@@ -10,7 +10,7 @@
 </table>
 
 ## Effect
-Assume, you have a target model(This means that you have an incomplete triple graph with elements in the target component only) and you want to create a consistent graph with source component, correspondence component and target component. This tool generates a completed graph 
+Assume, you have a target model (This means that you have an incomplete triple graph with elements in the target component only) and you want to create a consistent graph with source component, correspondence component and target component. This tool generates a completed graph 
 considering the given rules in an Backward Transformation Process. 
 
 ## Closer Demonstration  
@@ -24,7 +24,7 @@ considering the given rules in an Backward Transformation Process.
 <p>Execution and generation of a completed graph.</p>
    <ol>
        <li>Click the button described in <b>"Execution".</b> (above)</li>
-       <li><p>If the Transformation succeedes the following window will pop up:</p>
+       <li><p>If the transformation succeedes the following window will pop up:</p>
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Target%20Consistency%20Check.png" alt="Target Consistency Check"></p>
            <p>This notification lists the applied rules and whether the Consistency Check has been
               successful.</p>
