@@ -4,8 +4,8 @@
   <tr>
     <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Integration%20Button.png" alt="Integration Button"></td>
     <td>Integration Button</td>
-    <td>Selecting this Button causes the Start of the Integration Process. (You can find a detailed 
-        Description of the Effect below.)</td>
+    <td>Selecting this button causes the start of the Integration Process. (You can find a detailed 
+        description of the effect below.)</td>
   </tr>
 </table>
 
