@@ -4,35 +4,35 @@
   <tr>
     <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Backward%20Transformation.png" alt="Backward Transformation"></td>
     <td>Backward Transformation Button</td>
-    <td>Selecting this Button causes the Start of the Backward Transformation. (You can find a detailed 
-        Description of the Effect below.)</td>
+    <td>Selecting this button causes the start of the Backward Transformation. (You can find a detailed 
+        description of the effect below.)</td>
   </tr>
 </table>
 
 ## Effect
-If you have an incomplete Graph with just the Target Component, and you want to create a consistent Graph with Target Component, Corresponding Component and Source Component, this Tool generates a completed Graph 
-considering the given Rules in an Backward Transformation Process. 
+Assume, you have a target model(This means that you have an incomplete triple graph with elements in the target component only) and you want to create a consistent graph with source component, correspondence component and target component. This tool generates a completed graph 
+considering the given rules in an Backward Transformation Process. 
 
 ## Closer Demonstration  
 
 <p><b>1. Starting Position:</b> <br />
-<p>Incomplete Graph without Corresponding and Source Component.</p>
+<p>Incomplete graph without correspondence and source component.</p>
  <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Backward%20Tranformation%20Start.png" alt="Backward Transformation Start"></p>
 <br />
 
 <b>2. Backward Transformation</b>  
-<p>Execution and Generation of a completed Graph.</p>
+<p>Execution and generation of a completed graph.</p>
    <ol>
-       <li>Klick the Button that is described in <b>"Execution".</b> (above)</li>
-       <li><p>If the Transformation succeedes the following Window will pop up:</p>
+       <li>Click the button described in <b>"Execution".</b> (above)</li>
+       <li><p>If the Transformation succeedes the following window will pop up:</p>
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Target%20Consistency%20Check.png" alt="Target Consistency Check"></p>
-           <p>This Notification lists the applied Rules and whether the Consistency Check has been
+           <p>This notification lists the applied rules and whether the Consistency Check has been
               successful.</p>
            <br />
        </li>
    </ol>
 <p><b>3. End Stage:</b> <br /></p>
-<p>Completed Graph with Source Component, Corresponding Component and Target Component.</p>
+<p>Completed graph with Source Component, Corresponding Component and Target Component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Finished%20BT.png" alt="Finished BT">
 <br />
-<b>Important: The green colored Marks are just for the Illustration of the Initial Situation.</b>
+<b>Important: The green colored marks are just for the illustration of the initial situation.</b>
