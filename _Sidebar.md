@@ -1,4 +1,4 @@
-HenshinTGG Editor
+<p>HenshinTGG Editor
 
 <ol>
     <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Forward-Model-Translation">Forward Model Translation</a></li>
@@ -6,7 +6,7 @@ HenshinTGG Editor
     <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Model-Integration">Model Integration</li>
     <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Consistency-Checking">Consistancy Checking</li>
     <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/General-Editing-Operations">General Editing Operations</li>
-</ol>
+</ol></p>
 
 Henshin Editor
 <ol>
