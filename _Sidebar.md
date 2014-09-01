@@ -5,3 +5,4 @@ Henshine TGG
        * [Model Integration](Model Integration)
        * [Consistency Check](Consistency Check)
        * [General Editing Operations](General Editing Operations)
+[General Editing Operations](General Editing Operations)
