@@ -4,5 +4,5 @@
 Online Examples</a></li>
     <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Relevant-Eclipse-Frameworks">
 Relevant Eclipse Framework</a></li>
-    <li>Publications</li>
+    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Publications"> Publications<a></li>
 </ol>
