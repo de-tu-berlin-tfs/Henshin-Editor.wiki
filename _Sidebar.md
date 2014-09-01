@@ -1,4 +1,4 @@
-Contents
+Contents<br />
 HenshinTGG Editor
 
 <ol>
