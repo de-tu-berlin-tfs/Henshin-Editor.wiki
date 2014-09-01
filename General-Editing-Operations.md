@@ -25,7 +25,7 @@
      </td>
      <td>Align Buttons</td>
      <td> <p>To Adjust the position of the Nodes you have to select at least 2 of them. After you did the
-          selection, you are able to klick on one of the Options given. <b>Attention:</b> The adjustment 
+          selection, you are able to click on one of the Options given. <b>Attention:</b> The adjustment 
           will be performed referring to the position of the Red Marked Node. (Picture Below).</p>
           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Marking%20Nodes.png" alt="Marking Nodes">
 
