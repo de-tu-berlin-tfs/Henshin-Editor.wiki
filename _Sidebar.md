@@ -1,3 +1,6 @@
 Henshine TGG
        
-<ul><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Forward-Model-Translation">Forward Model Translation</a>
+<ul><li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Forward-Model-Translation">Forward Model Translation</a></li>
+    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Backward-Model-Translation">Backward Model Translation</li>
+    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Backward-Model-Translation">Model Integration</li>
+    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Consistency-Checking">Consistancy Checking</li>
