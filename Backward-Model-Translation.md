@@ -10,7 +10,6 @@
 </table>
 
 ## Effect
-
 If you have an incomplete Graph with just the Target Component, and you want to create a consistent Graph with Target Component, Corresponding Component and Source Component, this Tool generates a completed Graph 
 considering the given Rules in an Backward Transformation Process. 
 
