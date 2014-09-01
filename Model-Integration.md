@@ -33,7 +33,7 @@ considering the given rules in an Backward Transformation Process.
        </li>
    </ol>
 <p><b>3. End Stage:</b> <br /></p>
-<p>Complete triple Graph with Source Component, Corresponding Component and Target Component.</p>
+<p>Completed triple Graph with Source Component, Corresponding Component and Target Component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/End%20Graph%20Integration.png" alt="Finished BT">
 <br />
 <b>Important: The green colored marks are just for the illustration of the initial situation.</b>
