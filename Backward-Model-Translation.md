@@ -29,7 +29,7 @@ Assume, you have a target model (This means that you have an incomplete triple g
        </li>
    </ol>
 <p><b>3. End Stage:</b> <br /></p>
-<p>Complete graph with Source Component, Correspondence Component and Target Component.</p>
+<p>Completed graph with Source Component, Correspondence Component and Target Component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Finished%20BT.png" alt="Finished BT">
 <br />
 <b>Important: The green coloured marks specify all elements that have been translated by the execution. If an execution is not successful (consistency check fails), then the untranslated elements are marked with "[!tr]" in red colour.</b>
