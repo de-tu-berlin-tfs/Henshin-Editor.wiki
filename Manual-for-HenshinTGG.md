@@ -10,4 +10,5 @@ The manual is under construction.
    * Delta based forward propagation
    * Delta based backward propagation
 
-(C) 2014 Henshin devlopers. Authors in alphabetic order: Susann Gottmann, Frank Hermann, Mikus W.
+(C) 2014 Henshin devlopers. 
+Authors in alphabetic order: Susann Gottmann, Frank Hermann, Mikus W.
