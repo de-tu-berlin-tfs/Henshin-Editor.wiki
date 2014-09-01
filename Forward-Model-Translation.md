@@ -25,7 +25,7 @@ considering the given rules in an Forward Transformation Process.
 <p>Execution and generation of a complete triple graph.</p>
    <ol>
        <li>Click the button described in <b>"Execution".</b> (above)</li>
-       <li><p>If the transformation succeedes, the following window will pop up:</p>
+       <li><p>If the transformation succeeds, the following window will pop up:</p>
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Source%20Consistency%20Check.png" alt="Source Consistency Check">
            <p>This notification lists the applied rules and whether the Consistency Check has been
               successful.</p>
@@ -33,8 +33,9 @@ considering the given rules in an Forward Transformation Process.
        </li>
    </ol>
 <p><b>3. End Stage:</b> <br /></p>
-<p>Complete graph with Source Component, Corresponding Component and Target Component.</p>
+<p>Completed graph with Source Component, Corresponding Component and Target Component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Finished%20FT.png" alt="Finished FT">
 <br />
-<b>Important: The green colored marks are just for the illustration of the initial situation.</b>
+<b>Important: The green coloured marks specify all elements that have been translated by the execution.
+If an execution is not successful (consistency check fails), then the untranslated elements are marked with "[!tr]" in red colour.</b>
 
