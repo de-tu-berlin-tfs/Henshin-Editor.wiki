@@ -21,7 +21,7 @@ considering the given rules in an Backward Transformation Process.
 <br />
 
 <b>2. Backward Transformation</b>  
-<p>Execution and generation of a completed graph.</p>
+<p>Execution and generation of a complete triple graph.</p>
    <ol>
        <li>Click the button described in <b>"Execution".</b> (above)</li>
        <li><p>If the transformation succeedes the following window will pop up:</p>
