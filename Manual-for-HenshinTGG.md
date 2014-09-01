@@ -14,4 +14,4 @@ The manual is under construction.
 -------
 (C) 2014 Henshin devlopers. 
 <br>
-Authors in alphabetic order: Susann Gottmann, Frank Hermann, Mikus W.
+Authors in alphabetic order: Susann Gottmann, Frank Hermann, Mikus Wolter
