@@ -1,4 +1,4 @@
-<b>Henshine TGG</b>
+Henshine TGG
        
        * [Forward Model Translation](Forward Model Translation)
        * [Backward Model Translation](Backward Model Translation)
