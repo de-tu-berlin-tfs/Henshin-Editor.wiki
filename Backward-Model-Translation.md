@@ -32,7 +32,7 @@ considering the given rules in an Backward Transformation Process.
        </li>
    </ol>
 <p><b>3. End Stage:</b> <br /></p>
-<p>Completed graph with Source Component, Corresponding Component and Target Component.</p>
+<p>Complet graph with Source Component, Corresponding Component and Target Component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Finished%20BT.png" alt="Finished BT">
 <br />
 <b>Important: The green colored marks are just for the illustration of the initial situation.</b>
