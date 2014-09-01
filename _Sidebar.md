@@ -14,3 +14,6 @@ Henshin Editor
 <ol>
     <li>In-Place Model Transformation</li>
 </ol>
+
+
+<a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Futher-Information">Further Information
