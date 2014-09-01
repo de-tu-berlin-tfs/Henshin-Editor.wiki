@@ -11,7 +11,7 @@
 
 ## Effect
 
-Assume, you have a source model and you want to create a consistent graph with source component, correspondence component and target component. This means that you have an incomplete triple Graph with elements in the source component only. Then, this tool generates a completed graph 
+Assume, you have a source model and you want to create a consistent graph with source component, correspondence component and target component. This means that you have an incomplete triple graph with elements in the source component only. Then, this tool generates a completed graph 
 considering the given rules in an Forward Transformation Process. 
 
 ## Closer Demonstration  
