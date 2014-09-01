@@ -4,15 +4,15 @@
   <tr>
     <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Forward%20Tranformation.png" alt="Forward Transformation"></td>
     <td>Forward Transformation Button</td>
-    <td>Selecting this Button causes the Start of the Forward Transformation. (You can find a detailed 
-        Description of the Effect below.)</td>
+    <td>Selecting this button causes the start of the Forward Transformation. (You can find a detailed 
+        description of the effect below.)</td>
   </tr>
 </table>
 
 ## Effect
 
-Assume, you have a source model and you want to create a consistent graph with source component, correspondence component and target component. This means that you have an incomplete triple Graph with elements in the source component only. Then, this Tool generates a completed Graph 
-considering the given Rules in an Forward Transformation Process. 
+Assume, you have a source model and you want to create a consistent graph with source component, correspondence component and target component. This means that you have an incomplete triple Graph with elements in the source component only. Then, this tool generates a completed graph 
+considering the given rules in an Forward Transformation Process. 
 
 ## Closer Demonstration  
 
@@ -22,19 +22,19 @@ considering the given Rules in an Forward Transformation Process.
 <br />
 
 <b>2. Forward Transformation</b>  
-<p>Execution and Generation of a complete triple Graph.</p>
+<p>Execution and generation of a complete triple graph.</p>
    <ol>
-       <li>Click the Button that is described in <b>"Execution".</b> (above)</li>
-       <li><p>If the Transformation succeedes, the following Window will pop up:</p>
+       <li>Click the button described in <b>"Execution".</b> (above)</li>
+       <li><p>If the transformation succeedes, the following window will pop up:</p>
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Source%20Consistency%20Check.png" alt="Source Consistency Check">
-           <p>This Notification lists the applied Rules and whether the Consistency Check has been
+           <p>This notification lists the applied rules and whether the Consistency Check has been
               successful.</p>
            <br />
        </li>
    </ol>
 <p><b>3. End Stage:</b> <br /></p>
-<p>Completed Graph with Source Component, Corresponding Component and Target Component.</p>
+<p>Completed graph with Source Component, Corresponding Component and Target Component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Finished%20FT.png" alt="Finished FT">
 <br />
-<b>Important: The green colored Marks are just for the Illustration of the Initial Situation.</b>
+<b>Important: The green colored marks are just for the illustration of the initial situation.</b>
 
