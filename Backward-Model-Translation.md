@@ -35,4 +35,4 @@ considering the given rules in an Backward Transformation Process.
 <p>Complete graph with Source Component, Corresponding Component and Target Component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Finished%20BT.png" alt="Finished BT">
 <br />
-<b>Important: The green colored marks are just for the illustration of the initial situation.</b>
+<b>Important: The green coloured marks specify all elements that have been translated by the execution. If an execution is not successful (consistency check fails), then the untranslated elements are marked with "[!tr]" in red colour.</b>
