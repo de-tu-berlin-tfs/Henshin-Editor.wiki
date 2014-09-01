@@ -11,7 +11,7 @@
 
 ## Effect
 
-Assume, you have a source model and a target model (This means that you have an incomplete triple graph without any element in the correspondence component) and you want to create a consistent graph with source component, correspondence component and target component. This tool generates a completed graph 
+Assume, you have a source model and a target model (This means that you have an incomplete triple graph without any element in the correspondence component) and you want to create a consistent graph with source component, correspondence component and target component. This tool generates a complete graph 
 considering the given rules in an Backward Transformation Process. 
 
 ## Closer Demonstration  
@@ -36,4 +36,4 @@ considering the given rules in an Backward Transformation Process.
 <p>Completed triple Graph with Source Component, Corresponding Component and Target Component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/End%20Graph%20Integration.png" alt="Finished BT">
 <br />
-<b>Important: The green colored marks are just for the illustration of the initial situation.</b>
+<b>Important: Important: The green coloured marks specify all elements that have been translated by the execution. If an execution is not successful (consistency check fails), then the untranslated elements are marked with "[!tr]" in red colour.</b>
