@@ -11,7 +11,7 @@
 
 ## Effect
 
-Assume, you have a triple graph with source component, correspondence component and target component. But you changed the source component and you want to re-establish the consistence by transmitting the changes into the Target Component. Then, this tool generates a completed graph considering the given rules in an State Based Forward Propagation Process. 
+Assume, you have a triple graph with source component, correspondence component and target component. But you changed the source component and you want to re-establish the consistence by transmitting the changes into the target component. Then, this tool generates a completed graph considering the given rules in an state based forward propagation process. 
 
 ## Closer Demonstration  
 
@@ -30,14 +30,28 @@ Assume, you have a triple graph with source component, correspondence component 
 <p>Execution and generation of a complete triple graph.</p>
    <ol>
        <li>Click the button described in <b>"Execution".</b> (above)</li>
-       <li><p>The State Based Forward Propagation is divided in two phases:
-              The consistency check, where the graph is checked on it's inconsistent parts
-              and the State Based Propagation where the target components are adapted on the source 
-              component </p>
-           <p></p>
-           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Source%20Consistency%20Check.png" alt="Source Consistency Check">
-           <p>This notification lists the applied rules and whether the Consistency Check has been
-              successful.</p>
+       <li>
+           <p>
+              <ol>
+                  <b>The state based forward propagation is divided in two phases:</b>
+                  <li><b>The consistency check</b> where the consistent parts will be marked
+                      green and the inconsistent parts will be marked red and</li>
+                  <li>The <b>Propagation of Changes</b> where the target components are adapted on the source 
+                  component</li> 
+              </ol>
+           </p>
+           <br />
+           <b>i.The Consistency Check</b>
+           <br />
+           <p>
+           After the consistency check has finished, a similar window will pop up:
+           </p>
+           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Propagation%20Consistency%20Check.png" alt="Source Consistency Check">
+           <p>This notification lists the applied rules and whether the consistency check has been
+              successful. (If the consistency check is successful, no further rules will be applied and the
+              state based propagation will be finished)</p>
+           <br />
+           <b>ii.Forward Propagation of Changes</b>
            <br />
        </li>
    </ol>
