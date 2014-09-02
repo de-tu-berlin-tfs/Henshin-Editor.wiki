@@ -36,7 +36,7 @@ Assume, you have a triple graph with source component, correspondence component 
                   <b>The state based forward propagation is divided in two phases:</b>
                   <li><b>The consistency check</b> where the consistent parts will be marked
                       green and the inconsistent parts will be marked red and</li>
-                  <li>The <b>Propagation of Changes</b> where the target components are adapted on the source 
+                  <li>The <b>Propagation of Changes</b> where the target components are adapted to the source 
                   component</li> 
               </ol>
            </p>
@@ -46,13 +46,19 @@ Assume, you have a triple graph with source component, correspondence component 
            <p>
            After the consistency check has finished, a similar window will pop up:
            </p>
-           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Propagation%20Consistency%20Check.png" alt="Source Consistency Check">
+           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Propagation%20Consistency%20Check.png" alt="State Based Propagation Consistency Check">
            <p>This notification lists the applied rules and whether the consistency check has been
               successful. (If the consistency check is successful, no further rules will be applied and the
               state based propagation will be finished)</p>
            <br />
            <b>ii.Forward Propagation of Changes</b>
-           <br />
+           <br />\
+            <p>
+               In this step, the inconsistent parts in the source component will be deleted and the
+               inconsistent Parts from the Source Side will be transmitted considering the given rules for a
+               forward propagation process. A similar window will pop up:
+           <p> 
+           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Consistancy%20Check%20Second.png" alt="State Based Consistancy Check Second">
        </li>
    </ol>
 <p><b>4. End Stage:</b> <br /></p>
