@@ -4,9 +4,9 @@
 environment:</b><br>
 
 Workshop website: <a href=http://www.transformation-tool-contest.eu/schedule.html>TTC 2014<a>
-
+<hr>
 Frank Hermann, Nico Nachtigall, Benjamin Braatz, Thomas Engel:<br>
-Solving the FIXML2Code-case with HenshinTGG:<br>
+Solving the FIXML2Code-case with HenshinTGG<br>
 <a href=http://www.transformation-tool-contest.eu/solutions/fixml/ttc2014_submission_9.pdf>PDF Description</a>
 | <a href=http://share20.eu/?page=ConfigureNewSession&vdi=Ubuntu12LTS_TTC14_64bit_HenshinTGG.vdi> SHARE Demo</a>
 </p>
