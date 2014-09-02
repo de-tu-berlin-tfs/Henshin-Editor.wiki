@@ -8,7 +8,7 @@ The manual is under construction.
 5. Model synchronisation
    * <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/State-Based-Forward-Propagation"> State Based Forward Propagation </a>
    * <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/State-Based-Backward-Propagation"> State Based Backward Propagation</a>
-   * Delta Based Forward Propagation
+   * <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Delta-Based-Forward-Propagation"> Delta Based Forward Propagation</a>
    * Delta Based Backward Propagation
 
 
