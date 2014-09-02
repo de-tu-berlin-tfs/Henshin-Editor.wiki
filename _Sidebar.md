@@ -1,5 +1,5 @@
 <b>Contents</b><br />
-HenshinTGG Editor
+Manual HenshinTGG Editor
 
 <ol>
     <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Forward-Model-Translation">Forward Model Translation</a></li>
@@ -9,7 +9,7 @@ HenshinTGG Editor
     <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/General-Editing-Operations">General Editing Operations</li>
 </ol>
 
-Henshin Editor
+Manual for Muvitor Henshin Editor
 
 <ol>
     <li>In-Place Model Transformation</li>
