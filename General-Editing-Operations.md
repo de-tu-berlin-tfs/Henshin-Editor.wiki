@@ -35,13 +35,13 @@
         <td>
           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Marked%20for%20Aligning.png" width="100%" alt="Marked for Aligning">
         </td>
-        </tr>
-        <tr>
+   </tr>
+   <tr>
         <td> During selection (mouse button pressed)
         </td>
         <td> After selection (mouse button released)
         </td>
-    </tr>
+   </tr>
 </table>
           
 <p><b>Options:</b> 
