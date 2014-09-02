@@ -27,10 +27,24 @@
      <td> <p>To Adjust the position of the Nodes you have to select at least 2 of them. After you did the
           selection, you are able to click on one of the Options given. <b>Attention:</b> The adjustment 
           will be performed referring to the position of the Red Marked Node. (Picture Below).</p>
-          <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Marking%20Nodes.png" alt="Marking Nodes">
-
-          <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Marked%20for%20Aligning.png" alt="Marked for Aligning">
-          <p><b>Options:</b> 
+<table cellpadding="0px" border="0px">
+    <tr>
+        <td>
+          <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Marking%20Nodes.png" width="100%" alt="Marking Nodes">
+        </td>
+        <td>
+          <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Marked%20for%20Aligning.png" width="100%" alt="Marked for Aligning">
+        </td>
+        </tr>
+        <tr>
+        <td> During selection (mouse button pressed)
+        </td>
+        <td> After selection (mouse button released)
+        </td>
+    </tr>
+</table>
+          
+<p><b>Options:</b> 
              <ol>
                  <li><b>Align Left</b> lines up the selected nodes on a fictive vertical line on the red 
                      marked Nodes' Left Border.</li>
@@ -46,7 +60,7 @@
                         from the Red Marked Nodes' center.</li>
              </ol>
           </p>
-     </td>
+     
    </tr>
    <tr>
         <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Automatic%20Tree%20Layout%20Button.png" alt="Automatic Tree Layout Button">
