@@ -22,5 +22,5 @@ Wednesday Dec 4, 2013 11:00 - 11:18<br>
 <a href=http://videos.birs.ca/2013/13w5115/201312041100-Hermann.mp4>Correctness and Completeness for Incremental Model Synchronisation Based on TGGs</a><br>
 </p>
 <p>
-3) <a href=http://www.birs.ca/workshops/2013/13w5115/files/>Slides</a> for all the presentations of the BIRS Workshop. 
+3) <a href=http://www.birs.ca/workshops/2013/13w5115/files/>Slides</a> for all presentations of the BIRS Workshop. 
 </p>
