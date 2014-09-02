@@ -63,8 +63,7 @@ Assume, you have a triple graph with source component, correspondence component 
    </ol>
 <p><b>4. End Stage:</b> <br /></p>
 <p>Completed graph with Source Component, Corresponding Component and Target Component.</p>
-<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Finished%20FT.png" alt="Finished FT">
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Propagation%20Finished.png" alt="State Based Propagation Finished">
 <br />
-<b>Important: The green coloured marks specify all elements that have been translated by the execution.
-If an execution is not successful (consistency check fails), then the untranslated elements are marked with "[!tr]" in red colour.</b>
+<b>Important: </b>
 
