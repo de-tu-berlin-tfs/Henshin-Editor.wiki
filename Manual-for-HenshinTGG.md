@@ -6,10 +6,10 @@ The manual is under construction.
 4. <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Consistency-Checking">Consistency Checking
 </a>
 5. Model synchronisation
-   * State based forward propagation
-   * State based backward propagation
-   * Delta based forward propagation
-   * Delta based backward propagation
+   * <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/State-Based-Forward-Propagation"> State Based Forward Propagation </a>
+   * State Based Backward Propagation
+   * Delta Based Forward Propagation
+   * Delta Based Backward Propagation
 
 
 -------
