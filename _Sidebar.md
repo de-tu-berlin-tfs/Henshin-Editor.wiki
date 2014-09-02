@@ -1,5 +1,5 @@
 <b>Contents</b><br />
-Manual for HenshinTGG Editor
+<a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Manual-for-HenshinTGG-Editor"> Manual for HenshinTGG Editor</a>
 
 <ol>
     <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Forward-Model-Translation">Forward Model Translation</a></li>
