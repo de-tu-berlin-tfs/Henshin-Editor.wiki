@@ -52,7 +52,7 @@ Assume, you have a triple graph with source component, correspondence component 
               state based propagation will be finished)</p>
            <br />
            <b>ii.Forward Propagation of Changes</b>
-           <br />\
+           <br />
             <p>
                In this step, the inconsistent parts in the source component will be deleted and the
                inconsistent Parts from the Source Side will be transmitted considering the given rules for a
