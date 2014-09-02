@@ -7,16 +7,14 @@
 2) Selected contributions about TGGs and HenshinTGG
 </p>
 <p>
-- Frank Hermann, University of Luxembourg
-Monday Dec 2, 2013 14:21 - 15:28
-Minitutorial: Bidirectional transformations based on graph transformation
-Watch video | Download video: 201312021421-Hermann.mp4 (133M)
+- Frank Hermann, University of Luxembourg<br>
+Monday Dec 2, 2013 14:21 - 15:28<br>
+<a href=http://videos.birs.ca/2013/13w5115/201312021421-Hermann.mp4>Minitutorial: Bidirectional transformations based on graph transformation</a>
 </p>
 <p>
 - Frank Hermann, University of Luxembourg
 Thursday Dec 5, 2013 16:55 - 17:13
-HenshinTGG: TGG-Extension of HenshinEMF
-Watch video | Download video: 201312051655-Hermann.mp4 (55M)
+HenshinTGG: TGG-Extension of HenshinEMF</a>
 </p>
 <p>
 - Frank Hermann, University of Luxembourg
