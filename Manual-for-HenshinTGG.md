@@ -10,9 +10,3 @@ The manual is under construction.
    * <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/State-Based-Backward-Propagation"> State Based Backward Propagation</a>
    * <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Delta-Based-Forward-Propagation"> Delta Based Forward Propagation</a>
    * <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Delta-Based-Backward-Propagation"> Delta Based Backward Propagation</a>
-
-
--------
-(C) 2014 Henshin devlopers. 
-<br>
-Authors in alphabetic order: Susann Gottmann, Frank Hermann, Mikus Wolter
