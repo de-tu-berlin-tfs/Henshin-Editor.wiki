@@ -1,5 +1,5 @@
-##Video tutorials on bidirectional transformations
-##Videos at BIRS workshop on bidirectional transformations 2013 in Canada
+##Video tutorials on bidirectional transformations 
+<b>Videos at BIRS workshop on bidirectional transformations 2013 in Canada</b>
 <p>
 1) <a href=http://www.birs.ca/events/2013/5-day-workshops/13w5115/videos>General web page of BIRS workshop</a>
 </p>
@@ -12,9 +12,9 @@ Monday Dec 2, 2013 14:21 - 15:28<br>
 <a href=http://videos.birs.ca/2013/13w5115/201312021421-Hermann.mp4>Minitutorial: Bidirectional transformations based on graph transformation</a>
 </p>
 <p>
-- Frank Hermann, University of Luxembourg
-Thursday Dec 5, 2013 16:55 - 17:13
-HenshinTGG: TGG-Extension of HenshinEMF</a>
+- Frank Hermann, University of Luxembourg<br>
+Thursday Dec 5, 2013 16:55 - 17:13<br>
+<a href=http://videos.birs.ca/2013/13w5115/201312051655-Hermann.mp4>HenshinTGG: TGG-Extension of HenshinEMF</a><br>
 </p>
 <p>
 - Frank Hermann, University of Luxembourg
