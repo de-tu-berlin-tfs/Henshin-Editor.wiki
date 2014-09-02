@@ -18,7 +18,7 @@ CEUR-WS.org, 2014.
 </p>
 <p>
 [EHGB12]
-Claudia Ermel, Frank Hermann, Jürgen Gall, Daniel Binanzer: Visual Modeling and
-Analysis of EMF Model Transformations Based on Triple Graph Grammars. In: Electronic
+Claudia Ermel, Frank Hermann, Jürgen Gall, Daniel Binanzer:<a href="http://scholar.google.lu/citations?view_op=view_citation&hl=en&user=tygGKvsAAAAJ&cstart=20&pagesize=80&citation_for_view=tygGKvsAAAAJ:bEWYMUwI8FkC"> Visual Modeling and
+Analysis of EMF Model Transformations Based on Triple Graph Grammars.</a> In: Electronic
 Communications of the EASST, vol. 54, EASST, 2012.
 </p>
