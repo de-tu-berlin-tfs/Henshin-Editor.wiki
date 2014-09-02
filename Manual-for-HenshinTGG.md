@@ -9,7 +9,7 @@ The manual is under construction.
    * <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/State-Based-Forward-Propagation"> State Based Forward Propagation </a>
    * <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/State-Based-Backward-Propagation"> State Based Backward Propagation</a>
    * <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Delta-Based-Forward-Propagation"> Delta Based Forward Propagation</a>
-   * Delta Based Backward Propagation
+   * <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Delta-Based-Backward-Propagation"> Delta Based Backward Propagation</a>
 
 
 -------
