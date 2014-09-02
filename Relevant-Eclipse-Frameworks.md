@@ -4,12 +4,10 @@
     <li>- <a href="http://www.eclipse.org/henshin/">Graph transformation with Henshin</a></li>
     <li>
          - Triple graph transformation with HenshinTGG:<br>
-        <ol>
-             <li><a href="http://www.eclipse.org/henshin/projects.php">Project Overview on Eclipse Website</a><br></li>
-             <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor">Repository on Github Website</a>
-</li>
-        </ol>
-     </li>
+       
+             1. <a href="http://www.eclipse.org/henshin/projects.php">Project Overview on Eclipse Website</a><br>
+             2. <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor">Repository on Github Website</a>
+    </li>
 </ul>
 
 
