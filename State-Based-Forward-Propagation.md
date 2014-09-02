@@ -4,7 +4,7 @@
   <tr>
     <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Forward%20Propagation%20Button.png" alt="State Based Forward Propagation Button"></td>
     <td>State Based Forward Propagation Button</td>
-    <td>Selecting this button causes the start of a State Based Forward Propagation. (You can find a detailed
+    <td>Selecting this button causes the start of a state basedforward propagation. (You can find a detailed
         description of the effect below.)</td>
   </tr>
 </table>
