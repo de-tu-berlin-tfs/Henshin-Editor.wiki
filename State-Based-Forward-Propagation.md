@@ -22,26 +22,26 @@ Assume, you have a triple graph with source component, correspondence component 
 
 <b>2. Modification of the Source Component</b> 
 <br />
+<br />
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Forward%20Propagation%20Change.png" alt="Source Consistency Check">
+<br />
 
-
-
-
-
-
-
-
+<b>3. State Based Forward Propagation</b> 
 <p>Execution and generation of a complete triple graph.</p>
    <ol>
        <li>Click the button described in <b>"Execution".</b> (above)</li>
-       <li><p>If the transformation succeeds, the following window will pop up:</p>
+       <li><p>The State Based Forward Propagation is divided in two phases:
+              The consistency check, where the graph is checked on it's inconsistent parts
+              and the State Based Propagation where the target components are adapted on the source 
+              component </p>
+           <p></p>
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Source%20Consistency%20Check.png" alt="Source Consistency Check">
            <p>This notification lists the applied rules and whether the Consistency Check has been
               successful.</p>
            <br />
        </li>
    </ol>
-<p><b>3. End Stage:</b> <br /></p>
+<p><b>4. End Stage:</b> <br /></p>
 <p>Completed graph with Source Component, Corresponding Component and Target Component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Finished%20FT.png" alt="Finished FT">
 <br />
