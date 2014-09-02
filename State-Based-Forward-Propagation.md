@@ -36,7 +36,7 @@ Assume, you have a triple graph with source component, correspondence component 
                   <b>The state based forward propagation is divided in two phases:</b>
                   <li><b>The consistency check</b> where the consistent parts will be marked
                       green and the inconsistent parts will be marked red and</li>
-                  <li>The <b>Propagation of Changes</b> where the target components are adapted to the source 
+                  <li>Finished FTThe <b>Propagation of Changes</b> where the target components are adapted to the source 
                   component</li> 
               </ol>
            </p>
@@ -65,5 +65,6 @@ Assume, you have a triple graph with source component, correspondence component 
 <p>Completed graph with Source Component, Corresponding Component and Target Component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Propagation%20Finished.png" alt="State Based Propagation Finished">
 <br />
-<b>Important: </b>
+<b>Important: If there are no elements in the target component at the beginning of the process, the state
+based propagation has the same effects as the forward model translation </b>
 
