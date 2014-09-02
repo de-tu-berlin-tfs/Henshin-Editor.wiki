@@ -9,7 +9,7 @@
     <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/General-Editing-Operations">General Editing Operations</li>
 </ol>
 
-Manual for Muvitor Henshin Editor
+<a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Manual-For-Muvitor-Henshin-Editor">Manual for Muvitor Henshin Editor</a>
 
 <ol>
     <li>In-Place Model Transformation</li>
