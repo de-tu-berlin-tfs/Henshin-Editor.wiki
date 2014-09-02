@@ -22,7 +22,7 @@ Assume, you have a triple graph with source component, correspondence component 
 
 <b>2. Modification of the Source Component</b> 
 <br />
-<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State Based%20Forward%20Propagation%20Change.png" alt="Source Consistency Check">
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Forward%20Propagation%20Change.png" alt="Source Consistency Check">
 
 
 
