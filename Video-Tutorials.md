@@ -1,7 +1,7 @@
 ##Video tutorials on bidirectional transformations 
 <b>Videos at BIRS workshop on bidirectional transformations 2013 in Canada</b>
 <p>
-1) <a href=http://www.birs.ca/events/2013/5-day-workshops/13w5115/videos>General web page of BIRS workshop</a>
+1) <a href=http://www.birs.ca/events/2013/5-day-workshops/13w5115/videos>General web page of BIRS workshop.</a>
 </p>
 <p>
 2) Selected contributions about TGGs and HenshinTGG
@@ -22,6 +22,5 @@ Wednesday Dec 4, 2013 11:00 - 11:18<br>
 <a href=http://videos.birs.ca/2013/13w5115/201312041100-Hermann.mp4>Correctness and Completeness for Incremental Model Synchronisation Based on TGGs</a><br>
 </p>
 <p>
-- Slides:
-http://www.birs.ca/workshops/2013/13w5115/files/
+3) <a href=http://www.birs.ca/workshops/2013/13w5115/files/>Slides</a> for all the presentations of the BIRS Workshop. 
 </p>
