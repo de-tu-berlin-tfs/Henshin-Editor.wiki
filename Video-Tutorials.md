@@ -17,11 +17,9 @@ Thursday Dec 5, 2013 16:55 - 17:13<br>
 <a href=http://videos.birs.ca/2013/13w5115/201312051655-Hermann.mp4>HenshinTGG: TGG-Extension of HenshinEMF</a><br>
 </p>
 <p>
-- Frank Hermann, University of Luxembourg
-Wednesday Dec 4, 2013 11:00 - 11:18
-Correctness and Completeness for Incremental
-Model Synchronisation Based on TGGs
-Watch video | Download video: 201312041100-Hermann.mp4 (52M
+- Frank Hermann, University of Luxembourg<br>
+Wednesday Dec 4, 2013 11:00 - 11:18<br>
+<a href=http://videos.birs.ca/2013/13w5115/201312041100-Hermann.mp4>Correctness and Completeness for Incremental Model Synchronisation Based on TGGs</a><br>
 </p>
 <p>
 - Slides:
