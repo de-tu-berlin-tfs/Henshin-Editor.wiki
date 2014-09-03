@@ -17,7 +17,7 @@ using the generated IT-rules in an model integration process.
 ## Closer Demonstration  
 
 <p><b>1. Starting Position:</b> <br />
-<p>Incomplete graph without correspondence component.</p>
+<p><b>Input: </b>Incomplete graph without correspondence component.</p>
  <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Integration%20Start.png" alt="Integration Start"></p>
 <br />
 
