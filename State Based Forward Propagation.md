@@ -4,7 +4,7 @@
   <tr>
     <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Forward%20Propagation%20Button.png" alt="State Based Forward Propagation Button"></td>
     <td>State Based Forward Propagation Button</td>
-    <td>Selecting this button causes the start of a state based forward propagation. (You can find a detailed
+    <td>SelectinA similar windowg this button causes the start of a state based forward propagation. (You can find a detailed
         description of the effect below.)</td>
   </tr>
 </table>
@@ -14,9 +14,8 @@
 Assume, you have a triple graph with source component, correspondence component and target component. But you changed the source component and you want to re-establish consistency by transmitting the changes into the target component. Then, this tool generates a completed graph using the generated CC- and FT- rules in an state based forward propagation process. 
 
 ## Closer Demonstration  
-
 <p><b>1. Starting Position:</b> <br />
-<p>Input: Consistent graph</p>
+<p><b>Input:</b> Consistent graph</p>
  <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Forward%20Propagation%20Start.png" alt="State Based Forward Propagation Start"></p>
 <br />
 
