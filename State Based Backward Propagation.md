@@ -23,7 +23,7 @@ Assume, you have a triple graph with source component, correspondence component 
 <b>2. Modification of the Source Component</b> 
 <br />
 <br />
-<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Forward%20Propagation%20Change.png" alt="Source Consistency Check">
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Change.png" alt="State Based Backward Propagation Change">
 <br />
 
 <b>3. State Based Backward Propagation</b> 
@@ -56,10 +56,10 @@ Assume, you have a triple graph with source component, correspondence component 
            <b>ii.Backward Propagation of Changes</b>
            <br />
             <p>
-               In this step, the inconsistent parts in the source component will be deleted and the
-               inconsistent Parts from the Target Side will be transmitted considering the given rules for a
-               state based backward propagation process. A similar window will pop up:
-           <p> 
+               In this step, the inconsistent parts in the correspondence component and the source component
+               will be deleted and the modified elements from the Target Side will be transmitted considering
+               the given rules for a state based backward propagation process. A similar window will pop up:
+            </p> 
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Consistancy%20Check%20Second.png" alt="State Based Consistancy Check Second">
        </li>
    </ol>
