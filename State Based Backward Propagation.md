@@ -11,16 +11,16 @@
 
 ## Effect
 
-Assume, you have a triple graph with source component, correspondence component and target component. But you changed the target component and you want to re-establish the consistence by transmitting the changes into the source component. Then, this tool generates a completed graph considering the generated rules in an state based backward propagation process. 
+Assume, you have a triple graph with source component, correspondence component and target component. But you changed the target component and you want to re-establish consistency by transmitting the changes into the source component. Then, this tool generates a completed graph using CC-and BT-rules in an state based backward propagation process. 
 
 ## Closer Demonstration  
 
 <p><b>1. Starting Position:</b> <br />
-<p>Consistent Graph</p>
+<p>Consistent graph</p>
  <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Forward%20Propagation%20Start.png" alt="State Based Forward Propagation Start"></p>
 <br />
 
-<b>2. Modification of the Source Component</b> 
+<b>2. Modification of the Target Component</b> 
 <br />
 <br />
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Change.png" alt="State Based Backward Propagation Change">
@@ -29,16 +29,16 @@ Assume, you have a triple graph with source component, correspondence component 
 <b>3. State Based Backward Propagation</b> 
 <p>Execution and generation of a complete triple graph.</p>
    <ol>
-       <li>Click the button described in <b>"Execution".</b> (above)</li>
+       <li>Click the button described in <b>"Execution"</b> (see above.)</li>
        <li>
            <p>
               <ol>
                   <p>
-                  <b>The state based backward propagation is divided in two phases:</b>
+                  <b>The state based backward propagation is divided into two phases:</b>
                   </p>
                   <li><b>The consistency check</b> where the consistent parts will be marked
                       green and the inconsistent parts will be marked red and</li>
-                  <li>The <b>Propagation of Changes</b> where the source component is adapted to
+                  <li>The <b>propagation of changes</b> where the source component is adapted to
                       the target component</li> 
               </ol>
            </p>
@@ -57,14 +57,15 @@ Assume, you have a triple graph with source component, correspondence component 
            <br />
             <p>
                In this step, the inconsistent parts in the correspondence component and the source component
-               will be deleted and the modified elements from the Target Side will be transmitted considering
-               the given rules for a state based backward propagation process. A similar window will pop up:
+               will be deleted and the modified elements from the target side will be transmitted using the
+               generated CC- and BT-rules for a state based backward propagation process. A window like the
+               one below will pop up:
             </p> 
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Consistancy%20Check%20Second.png" alt="State Based Backward Propagation Consistancy Check">
        </li>
    </ol>
 <p><b>4. End Stage:</b> <br /></p>
-<p>Completed graph with Source Component, Corresponding Component and Target Component.</p>
+<p>Completed graph with source component, correspondence component and target component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Propagation%20Finished.png" alt="State Based Propagation Finished">
 <br />
 <b>Important: If there are no elements in the target component at the beginning of the process, the state
