@@ -16,6 +16,7 @@ In order to check the consistency of the whole graph, this tool scans every part
 ## Closer Demonstration  
 
 ### 1.Input: Consistent Graph
+<p><p><b>1. Starting Position:</b></p>
 <br />
  <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Consistent%20Graph%20Start.png" alt="Start Forward Transformation"></p>
 <br />
@@ -37,7 +38,10 @@ In order to check the consistency of the whole graph, this tool scans every part
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Green%20Marked%20Graph.png" alt="Green Marked Graph">
 <br />
 <br />
-### 2. Inconsistent Graph
+<hr>
+<h2> 2.Input: Inconsistent Graph </h2>
+<br />
+<p><b>1.Starting Position:</b> <br />
 <br />
  <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Inconsistent%20Graph%20Start.png" alt="Inconsistent Graph Start"></p>
 <br />
