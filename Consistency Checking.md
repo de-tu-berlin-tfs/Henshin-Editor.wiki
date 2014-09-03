@@ -24,9 +24,9 @@ In order to check the consistency of the whole graph, this tool scans every part
 <b>2. Consistency Check</b>  
 <p>Execution and examination of the graph</p>
    <ol>
-       <li>Click the button that is described in <b>"Execution".</b> (above)</li>
-       <li><p>If the graph is entirely consistent, the Consistency Check will succeed and the following 
-              Window will pop up: </p>
+       <li>Click the button that is described in <b>"Execution"</b> (see above).</li>
+       <li><p>If the graph is entirely consistent, the consistency check will succeed and the following 
+              window will pop up: </p>
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Consistency%20Check%20Succeeded.png" alt="Consistency Check Succeeded">
            <p>This notification lists the applied Rules and whether the Consistency Check has been
               successful.</p>
@@ -34,7 +34,7 @@ In order to check the consistency of the whole graph, this tool scans every part
        </li>
    </ol>
 <p><b>3. End Stage:</b> <br /></p>
-<p>If the Graph is completely consistent it will be marked entirely Green: </p>
+<p>If the Graph is completely consistent it will be marked entirely green: </p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Green%20Marked%20Graph.png" alt="Green Marked Graph">
 <br />
 <br />
@@ -49,17 +49,17 @@ In order to check the consistency of the whole graph, this tool scans every part
 <b>2. Consistency Check</b>  
 <p>Execution and examination of the graph</p>
    <ol>
-       <li>Click the Button that is described in <b>"Execution".</b> (above)</li>
-       <li><p>If the graph is <b>not</b> entirely consistent, the Consistency Check will <b>fail</b> and
-              the following Window will pop up: </p>
+       <li>Click the button that is described in <b>"Execution".</b> (see above).</li>
+       <li><p>If the graph is <b>not</b> entirely consistent, the consistency check will <b>fail</b> and
+              the following window will pop up: </p>
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Inconsistent%20Graph%20Consistency%20Check.png" alt="Inconsistent Graph Consistency Check">
-           <p>This notification lists the applied rules and whether the Consistency Check has been
+           <p>This notification lists the applied rules and whether the consistency check has been
               successful.</p>
            <br />
        </li>
 
 <p><b>3. End Stage:</b> <br /></p>
-<p>If the graph is <b>not</b> completely consistent the Consistent Part will be marked Green and the 
-   inconsistent part will be marked Red: </p>
+<p>If the graph is <b>not</b> completely consistent the consistent part will be marked green and the 
+   inconsistent part will be marked red: </p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Inconsistent%20Marked%20Graph.png" alt="Green Marked Graph">
 <br />
