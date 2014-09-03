@@ -60,7 +60,7 @@ Assume, you have a triple graph with source component, correspondence component 
                will be deleted and the modified elements from the Target Side will be transmitted considering
                the given rules for a state based backward propagation process. A similar window will pop up:
             </p> 
-           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Consistancy%20Check%20Second.png" alt="State Based Consistancy Check Second">
+           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Consistency%20Check.png" alt="State Based Consistancy Check Second">
        </li>
    </ol>
 <p><b>4. End Stage:</b> <br /></p>
