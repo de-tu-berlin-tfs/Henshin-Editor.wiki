@@ -16,7 +16,7 @@ Assume, you have a triple graph with source component, correspondence component 
 ## Closer Demonstration  
 
 <p><b>1. Starting Position:</b> <br />
-<p>Consistent graph</p>
+<p><b>Input:</b>Consistent graph</p>
  <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Forward%20Propagation%20Start.png" alt="State Based Forward Propagation Start"></p>
 <br />
 
