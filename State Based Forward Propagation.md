@@ -56,7 +56,7 @@ Assume, you have a triple graph with source component, correspondence component 
             <p>
                In this step, the inconsistent parts in the source component will be deleted and the
                inconsistent Parts from the Source Side will be transmitted considering the given rules for a
-               forward propagation process. A similar window will pop up:
+               state based propagation process. A similar window will pop up:
            <p> 
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Consistancy%20Check%20Second.png" alt="State Based Consistancy Check Second">
        </li>
