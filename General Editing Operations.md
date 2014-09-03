@@ -85,7 +85,7 @@
 
 <table>
        <tr>
-            <td><img width="100%" src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Remove%20Markers%20Button.png" alt="Remove Markers Button"></td>
+            <td><img width="150px" src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Remove%20Markers%20Button.png" alt="Remove Markers Button"></td>
             <td>Remove Markers Button</td>
             <td>This button is used for the removal of every mark in the graph. 
                 Nodes can be marked with:
