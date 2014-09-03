@@ -1,4 +1,4 @@
-# Executable online example
+# Executable online examples
 
 <b>Executable online example at transformation tool contest 2014 with link to SHARE test
 environment:</b><br>
