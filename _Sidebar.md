@@ -3,10 +3,16 @@
 
 <ol>
     <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Forward-Model-Translation">Forward Model Translation</a></li>
-    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Backward-Model-Translation">Backward Model Translation</li>
-    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Model-Integration">Model Integration</li>
-    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Consistency-Checking">Consistancy Checking</li>
-    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/General-Editing-Operations">General Editing Operations</li>
+    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Backward-Model-Translation">Backward Model Translation</a></li>
+    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Model-Integration">Model Integration</a></li>
+    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Consistency-Checking">Consistancy Checking</a></li>
+    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/General-Editing-Operations">General Editing Operations</a></li>
+   <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/State-Based-Forward-Propagation"> State Based Forward Propagation </a></li>
+   <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/State-Based-Backward-Propagation"> State Based Backward Propagation</a></li>
+   <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Delta-Based-Forward-Propagation"> Delta Based Forward Propagation</a></li>
+   <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Delta-Based-Backward-Propagation"> Delta Based Backward Propagation</a></li>
+
+
 </ol>
 
 <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Manual-For-Muvitor-Henshin-Editor">Manual for Muvitor Henshin Editor</a>
