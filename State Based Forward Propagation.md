@@ -33,7 +33,9 @@ Assume, you have a triple graph with source component, correspondence component 
        <li>
            <p>
               <ol>
+                  <p>
                   <b>The state based forward propagation is divided in two phases:</b>
+                  </p>
                   <li><b>The consistency check</b> where the consistent parts will be marked
                       green and the inconsistent parts will be marked red and</li>
                   <li>The <b>Propagation of Changes</b> where the target components are adapted to
