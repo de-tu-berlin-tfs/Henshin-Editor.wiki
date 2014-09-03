@@ -49,7 +49,7 @@ Assume, you have a triple graph with source component, correspondence component 
            After the consistency check has finished, a window like the one below will pop up:
            </p>
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Propagation%20Consistency%20Check.png" alt="State Based Propagation Consistency Check">
-           <p>This notification lists the applied rules and whether the consistency check has been
+           <p>This notification <b>lists the applied rules and whether the consistency check has been
               successful. (If the consistency check is successful, no further rules will be applied and the
               state based backward propagation will be finished)</p>
            <br />
@@ -61,7 +61,7 @@ Assume, you have a triple graph with source component, correspondence component 
                generated CC- and BT-rules for a state based backward propagation process. A window like the
                one below will pop up:
             </p> 
-           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Consistancy%20Check%20Second.png" alt="State Based Backward Propagation Consistancy Check">
+           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Consistancy%20Check%20Second.png" alt="State Based Backward Propagation Consistancy Check"><b>
        </li>
    </ol>
 <p><b>4. End Stage:</b> <br /></p>
