@@ -2,7 +2,7 @@
 
 <table border="1">
   <tr>
-    <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Button.png" alt="State Based Backward Propagation Button"></td>
+    <td> <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Button.png" alt="State Based Backward Propagation Button"></td>
     <td>State Based Backward Propagation Button</td>
     <td>Selecting this button causes the start of a state based backward propagation. (You can find a detailed
         description of the effect below.)</td>
@@ -11,7 +11,7 @@
 
 ## Effect
 
-Assume, you have a triple graph with source component, correspondence component and target component. But you changed the source component and you want to re-establish the consistence by transmitting the changes into the target component. Then, this tool generates a completed graph considering the generated FT rules in an state based forward propagation process. 
+Assume, you have a triple graph with source component, correspondence component and target component. But you changed the target component and you want to re-establish the consistence by transmitting the changes into the source component. Then, this tool generates a completed graph considering the generated rules in an state based backward propagation process. 
 
 ## Closer Demonstration  
 
@@ -26,7 +26,7 @@ Assume, you have a triple graph with source component, correspondence component 
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Forward%20Propagation%20Change.png" alt="Source Consistency Check">
 <br />
 
-<b>3. State Based Forward Propagation</b> 
+<b>3. State Based Backward Propagation</b> 
 <p>Execution and generation of a complete triple graph.</p>
    <ol>
        <li>Click the button described in <b>"Execution".</b> (above)</li>
@@ -34,12 +34,12 @@ Assume, you have a triple graph with source component, correspondence component 
            <p>
               <ol>
                   <p>
-                  <b>The state based forward propagation is divided in two phases:</b>
+                  <b>The state based backward propagation is divided in two phases:</b>
                   </p>
                   <li><b>The consistency check</b> where the consistent parts will be marked
                       green and the inconsistent parts will be marked red and</li>
-                  <li>The <b>Propagation of Changes</b> where the target components are adapted to
-                      the source component</li> 
+                  <li>The <b>Propagation of Changes</b> where the source component is adapted to
+                      the target component</li> 
               </ol>
            </p>
            <br />
@@ -51,14 +51,14 @@ Assume, you have a triple graph with source component, correspondence component 
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Propagation%20Consistency%20Check.png" alt="State Based Propagation Consistency Check">
            <p>This notification lists the applied rules and whether the consistency check has been
               successful. (If the consistency check is successful, no further rules will be applied and the
-              state based propagation will be finished)</p>
+              state based backward propagation will be finished)</p>
            <br />
-           <b>ii.Forward Propagation of Changes</b>
+           <b>ii.Backward Propagation of Changes</b>
            <br />
             <p>
                In this step, the inconsistent parts in the source component will be deleted and the
-               inconsistent Parts from the Source Side will be transmitted considering the given rules for a
-               state based propagation process. A similar window will pop up:
+               inconsistent Parts from the Target Side will be transmitted considering the given rules for a
+               state based backward propagation process. A similar window will pop up:
            <p> 
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Consistancy%20Check%20Second.png" alt="State Based Consistancy Check Second">
        </li>
