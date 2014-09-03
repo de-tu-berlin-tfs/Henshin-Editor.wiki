@@ -29,7 +29,7 @@ Assume, you have a triple graph with source component, correspondence component 
 <b>3. State Based Backward Propagation</b> 
 <p>Execution and generation of a complete triple graph.</p>
    <ol>
-       <li>Click the button described in <b>"Execution"</b> (see above.)</li>
+       <li>Click the button described in <b>"Execution"</b> (see above).</li>
        <li>
            <p>
               <ol>
