@@ -36,7 +36,7 @@ Assume, you have a triple graph with source component, correspondence component 
                   <p>
                   <b>The state based backward propagation is divided into two phases:</b>
                   </p>
-                  <li><b>The consistency check</b> where the consistent parts will be marked
+                  <li>The<b> consistency check</b> where the consistent parts will be marked
                       green and the inconsistent parts will be marked red and</li>
                   <li>The <b>propagation of changes</b> where the source component is adapted to
                       the target component</li> 
