@@ -6,7 +6,7 @@
     <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Backward-Model-Translation">Backward Model Translation</a></li>
     <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Model-Integration">Model Integration</a></li>
     <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Consistency-Checking">Consistancy Checking</a></li>
-    x
+    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/General-Editing-Operations">General Editing Operations</a></li>
    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/State-Based-Forward-Propagation"> State Based Forward Propagation </a></li>
    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/State-Based-Backward-Propagation"> State Based Backward Propagation</a></li>
    <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Delta-Based-Forward-Propagation"> Delta Based Forward Propagation</a></li>
