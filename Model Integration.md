@@ -27,13 +27,13 @@ using the generated IT-rules in an model integration process.
        <li>Click the button that is described in <b>"Execution"</b> (see above).</li>
        <li><p>If the integration succeedes the following window will pop up:</p>
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Consistency%20Check%20Integration.png" alt="Source-Target Consistency Check"></p>
-           <p>This notification lists the applied rules and whether the Consistency Check has been
+           <p>This notification lists the applied rules and whether the Consistency Check was
               successful.</p>
            <br />
        </li>
    </ol>
 <p><b>3. End Stage:</b> <br /></p>
-<p>Completed triple Graph with Source Component, Corresponding Component and Target Component.</p>
+<p>Completed triple graph with source component, corresponding component and target component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/End%20Graph%20Integration.png" alt="Finished BT">
 <br />
 <b>Important: The green coloured marks specify all elements that have been processed by the execution. If an execution is not successful (consistency check fails), then the unprocessed elements are marked with "[!tr]" in red colour.</b>
