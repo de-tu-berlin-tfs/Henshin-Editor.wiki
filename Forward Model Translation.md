@@ -17,7 +17,7 @@ using the generated FT-rules in an forward transformation process.
 ## Closer Demonstration  
 
 <p><b>1. Starting Position:</b> <br />
-<p>Input: Incomplete graph without correspondence and target component.</p>
+<p><b>Input:</b> Incomplete graph without correspondence and target component.</p>
  <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Start%20Forward%20Transformation.png" alt="Start Forward Transformation"></p>
 <br />
 
