@@ -16,7 +16,7 @@
      <li>
          <p>
             Anthony Anjorin, Alcino Cunha, Holger Giese, Frank Hermann, Arend Rensink, Andy
-            Schürr:<a href="http://scholar.google.lu/citations?view_op=view_citation&hl=en&user=tygGKvsAAAAJ&cstart=20&pagesize=80&citation_for_view=tygGKvsAAAAJ:VOx2b1Wkg3QC"> BenchmarX.</a> In:Proc. Int. Workshop on Bidirectional Transformations 2014 (BX 2014).
+            Schürr:<a href="http://scholar.google.lu/citations?view_op=view_citation&hl=en&user=tygGKvsAAAAJ&cstart=20&pagesize=80&citation_for_view=tygGKvsAAAAJ:VOx2b1Wkg3QC"> BenchmarX.</a> In: Proc. Int. Workshop on Bidirectional Transformations 2014 (BX 2014).
 CEUR-WS.org, 2014.
          </p>
     </li>
