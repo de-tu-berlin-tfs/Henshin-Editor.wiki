@@ -9,24 +9,24 @@
         <p>If you would like to remove one of the following components in your graph, click on the small
            grey triangle on the red crosses' right side and select one of the options given:</p>  
         <ul>
-            <li> <b>[S]</b>: Removes every element in the Source Component</li>
-            <li> <b>[C]</b>: Removes every element in the Correspondence
-                 Component</li>
-            <li> <b>[T]</b>: Removes every element in the Target Component</li>
-            <li> <b>[S+C]</b>: Removes every element of the Source- and Correspondence Component</li>
-            <li> <b>[C+T]</b>: Removes every element of the Target- and Correspondence Component</li>
+            <li> <b>[S]</b>: Removes every element in the source component</li>
+            <li> <b>[C]</b>: Removes every element in the correspondence
+                 component</li>
+            <li> <b>[T]</b>: Removes every element in the target component</li>
+            <li> <b>[S+C]</b>: Removes every element in the source- and correspondence component</li>
+            <li> <b>[C+T]</b>: Removes every element in the target- and correspondence component</li>
         </ul>
-        After selecting one of these options, click the Button with the Red Cross in order to delete the
-        selected Part.
+        After selecting one of these options, click the button with the red cross in order to delete the
+        selected part.
     </td>    
    </tr>
    <tr>
      <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Align%20Buttons.png" alt="Align Buttons">
      </td>
      <td>Align Buttons</td>
-     <td> <p>To Adjust the position of the Nodes you have to select at least 2 of them. After you did the
-          selection, you are able to click on one of the Options given. <b>Attention:</b> The adjustment 
-          will be performed referring to the position of the Red Marked Node. (Picture Below).</p>
+     <td> <p>To adjust the position of the nodes you have to select at least 2 of them. After you did the
+          selection, you are able to click on one of the options given. <b>Attention:</b> The adjustment 
+          will be performed referring to the position of the red marked node. (picture below).</p>
 <table cellpadding="0px" border="0px">
     <tr>
         <td>
@@ -47,17 +47,17 @@
 <p><b>Options:</b> 
              <ol>
                  <li><b>Align Left</b> lines up the selected nodes on a fictive vertical line on the red 
-                     marked Nodes' Left Border.</li>
+                     marked nodes' left border.</li>
                  <li><b>Align Right</b> lines up the selected nodes on a fictive vertical line on the red 
-                     marked Nodes' Right Border.</li>
+                     marked nodes' right border.</li>
                  <li><b>Align Top</b> lines up the selected nodes on a fictive horizontal line on the red 
                      marked nodes' top. </li>
                  <li><b>Align Bottom</b> lines up the selected nodes on a fictive horizontal line on the red 
-                     Marked Nodes' Bottom.</li>
+                     marked nodes' bottom.</li>
                  <li><b>Align Center</b> lines up the selected nodes on a fictive vertical line going out 
                         from the red marked nodes' center.</li>
-                 <li><b>Align Middle</b> lines up the selected Nodes on a fictive horizontal line going out 
-                        from the Red Marked Nodes' center.</li>
+                 <li><b>Align Middle</b> lines up the selected nodes on a fictive horizontal line going out 
+                        from the red marked nodes' center.</li>
              </ol>
           </p>
      
@@ -66,16 +66,16 @@
         <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Automatic%20Tree%20Layout%20Button.png" alt="Automatic Tree Layout Button">
         </td>
         <td>Auto- matic Tree Layout Button</td>
-        <td>By pressing this button you create an automatic tree layout which is optimized for The triple 
-            Graph. <b>Important:</b> There are other buttons whitch look the same way. Just the button that
-            is located next to the red cross is dedicated to work with the triple graph.
+        <td>By pressing this button you create an automatic tree layout which is optimized for the triple 
+            graphs. <b>Important:</b> There are other buttons which look the same way. Just the button that
+            is located next to the red cross is dedicated to work with triple graphs.
         </td>
    </tr>
    <tr>
         <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Show%20Grid.png" alt="Show Grid">
         </td>
         <td>Show Grid Button</td>
-        <td>Shows Grid for Better Orientation and Precise Positioning.</td>
+        <td>Shows a Grid for better orientation and precise positioning.</td>
    </tr>
      
 </table>
@@ -93,7 +93,7 @@
                     <li><b>Red</b> if they are not consistent.</li>
                     <li><b>Green</b> if they are consistent.</li>
                 </ul> 
-                 Those color marks appear after <a href="https://github.com/de-tu-berlin-tfs/manualTemp/wiki/Integration">Integrations</a> and Consistency Checks.
+                 Those color marks appear after <a href="https://github.com/de-tu-berlin-tfs/manualTemp/wiki/Integration">integrations</a> and consistency checks.
             </td>
        </tr>       
 </table>
