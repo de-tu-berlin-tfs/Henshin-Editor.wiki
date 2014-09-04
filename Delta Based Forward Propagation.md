@@ -1,3 +1,26 @@
+## Execution
+
+<table border="1">
+  <tr>
+    <td> <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Button.png" alt="Delta Based Forward Propagation Button"></td>
+    <td>Delta Based Forward Propagation Button</td>
+    <td>Selecting this button causes the start of a delta based forward propagation. (You can find a detailed
+        description of the effect below.)</td>
+  </tr>
+</table>
+
+## Effect
+
+<p>
+Assume, you have a consistent triple graph with source component, correspondence component and target component (all elements marked green/ with [tr]). Next you perform some modifications on the source component. Then, this tool propagates the changes to the target component using the generated CC-and BT-rules in a delta based forward propagation process:
+Only the elements initially marked green (with [tr]) of the triple graph are used in the first phase (consistency checking).<br>
+</p>
+
+Therefore we can observe the following scenarios:
+<ul>
+    <li>User Modification: a user deletes and adds elements again in the source component. Effect: Old Elements (corresponding to the elements in the source component) will be deleted in the Target Component. New Elements (corresponding to the elements in the source component) will be created in the target component. </li>
+    <li>Modification: a user does not change some elements in the source component. Effect: No change for these elements.</li>   
+</ul>
 
 <p><b>1. Starting Position:</b> <br />
 <p><b>Input: </b> Consistent graph (<a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Consistency-Checking">Consistency Check </a> 
