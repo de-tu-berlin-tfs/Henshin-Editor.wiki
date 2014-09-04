@@ -73,7 +73,7 @@ Creation of a new node in the Target component:
            <p>After the finished consistency check, the inconsistent parts which were marked green before
               are marked red, the unmarked (new) part remains unmarked.<br>
               It should look like shown in the following picture:</p>
-            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Second%20CC%20Graph.png" alt="Delta Based Forward Propagation Second CC Graph">  
+            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Backward%20Propagation%20Second%20CC%20Graph.png" alt="Delta Based Backward Propagation Second CC Graph">  
            <br />
              <b>ii.Forward Propagation of Changes</b>
            <br />
