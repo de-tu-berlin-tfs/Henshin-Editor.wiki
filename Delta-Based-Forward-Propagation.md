@@ -1,5 +1,4 @@
 
-
 <p><b>1. Starting Position:</b> <br />
 <p><b>Input: </b> Consistent graph (<a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Consistency-Checking">Consistency Check </a> 
 already performed)</p>
