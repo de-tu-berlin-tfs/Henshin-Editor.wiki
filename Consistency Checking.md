@@ -11,7 +11,7 @@
 
 ## Effect
 
-In order to check the consistency of the whole graph, this tool scans every part of the graph on its consistence. <b>Consistent elements(nodes/ edges/and attributes) will appear green, not consistent elements will appear red.</b>  
+In order to check the  consistency of the whole graph, this tool scans every part of the graph on its consistence. <b>Consistent elements(nodes/ edges/and attributes) will appear green, not consistent elements will appear red.</b>  
 
 ## Closer Demonstration  
 
