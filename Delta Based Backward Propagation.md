@@ -41,7 +41,7 @@ already performed)</p>
 <p>
 Creation of a new node in the Target component:
 </p>
-<img src="https://gisourcethub.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Backward%20Propagation%20Modification%202.png" alt="Delta Based Backward Propagation Modification 2">
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Backward%20Propagation%20Modification%202.png" alt="Delta Based Backward Propagation Modification 2">
 </p>
 <br />
 <b>3. Delta Based Backward Propagation</b> 
@@ -67,7 +67,7 @@ Creation of a new node in the Target component:
            <p>
               After the consistency check has finished, a window like the one below will pop up:
           </p>
-           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Second%20CC.png" alt="Delta Based Forward Propagation Second CC">
+           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Backward%20Propagation%20Consistancy%20Check%20Second.png" alt="Delta Based Backward Propagation Consistancy Check Second">
            <p>This notification lists the applied rules and whether the consistency check has been
               successful.</p>
            <p>After the finished consistency check, the inconsistent parts which were marked green before
