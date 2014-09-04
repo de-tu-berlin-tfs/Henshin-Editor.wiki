@@ -3,8 +3,8 @@
 <table border="1">
   <tr>
     <td> <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Button.png" alt="Delta Based Forward Propagation Button"></td>
-    <td>Delta Based Forward Propagation Button</td>
-    <td>Selecting this button causes the start of a delta based forward propagation. (You can find a detailed
+    <td>Delta Based Backward Propagation Button</td>
+    <td>Selecting this button causes the start of a delta based backward propagation. (You can find a detailed
         description of the effect below.)</td>
   </tr>
 </table>
@@ -12,7 +12,7 @@
 ## Effect
 
 <p>
-Assume, you have a consistent triple graph with source component, correspondence component and target component (all elements marked green/ with [tr]). Next you perform some modifications on the source component. Then, this tool propagates the changes to the target component using the generated CC-and BT-rules in a delta based forward propagation process:
+Assume, you have a consistent triple graph with source component, correspondence component and target component (all elements marked green/ with [tr]). Next you perform some modifications on the target component. Then, this tool propagates the changes to the source component using the generated CC-and BT-rules in a delta based backward propagation process:
 Only the elements initially marked green (with [tr]) of the triple graph are used in the first phase (consistency checking).<br>
 </p>
 
