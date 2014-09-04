@@ -18,8 +18,8 @@ Only the elements initially marked green (with [tr]) of the triple graph are use
 
 Therefore we can observe the following scenarios:
 <ul>
-    <li>User Modification: a user deletes and adds elements again in the source component. Effect: Old Elements (corresponding to the elements in the source component) will be deleted in the Target Component. New Elements (corresponding to the elements in the source component) will be created in the target component. </li>
-    <li>Modification: a user does not change some elements in the source component. Effect: No change for these elements.</li>   
+    <li>User Modification: a user deletes and adds elements again in the target component. Effect: Old elements (corresponding to the elements in the target component) will be deleted in the source component. New elements (corresponding to the elements in the target component) will be created in the source component.</li>
+    <li>Modification: a user does not change some elements in the target component. Effect: No change for these elements.</li>   
 </ul>
 
 <p><b>1. Starting Position:</b> <br />
@@ -28,23 +28,23 @@ already performed)</p>
  <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Concistency%20Check%20Before%20Delta%20Propagation%20.png" alt="Concistency Check Before Delta Propagation"></p>
 <br />
 
-<b>2. Modification of the Source Component</b> 
+<b>2. Modification of the Target Component</b> 
 <br />
 <br />
 <p>
-<p>Deletion of a node in the source component:
+<p>Deletion of a node in the target component:
 </p>
 <br />
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Propagation%20Modification%201.png" alt="State Based Backward Propagation Change">
 </p>
 <br />
 <p>
-Creation of a new node in the source component:
+Creation of a new node in the Target component:
 </p>
-<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Propagation%20Modification%202.png" alt="State Based Backward Propagation Change">
+<img src="https://gisourcethub.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Propagation%20Modification%202.png" alt="State Based Backward Propagation Change">
 </p>
 <br />
-<b>3. State Based Backward Propagation</b> 
+<b>3. Delta Based Backward Propagation</b> 
 <p>Execution and generation of an adapted triple graph.</p>
    <ol>
        <li>Click the button described in <b>"Execution"</b> (see above).</li>
@@ -52,13 +52,13 @@ Creation of a new node in the source component:
            <p>
               <ol>
                   <p>
-                  <b>The state based backward propagation is divided into two phases:</b>
+                  <b>The delta based backward propagation is divided into two phases:</b>
                   </p>
                   <li>The<b> consistency check</b> where the consistent parts will be marked
                       green and the inconsistent parts will be marked red (<b>Attention:</b> This consistency
                       check will only be applied on the already green marked parts)  and</li>
-                  <li>The <b>forward propagation of changes</b> where the targDelta%20Based%20Forward%20Propagation%20Third%20CCet component is adapted to
-                      the source component.</li> 
+                  <li>The <b>backward propagation of changes</b> where the source component is adapted to
+                      the target component.</li> 
               </ol>
            </p>
            <br />
@@ -72,7 +72,7 @@ Creation of a new node in the source component:
               successful.</p>
            <p>After the finished consistency check, the inconsistent parts which were marked green before
               are marked red, the unmarked (new) part remains unmarked.<br>
-              It could look like shown in the following picture:</p>
+              It should look like shown in the following picture:</p>
             <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Second%20CC%20Graph.png" alt="Delta Based Forward Propagation Second CC Graph">  
            <br />
              <b>ii.Forward Propagation of Changes</b>
