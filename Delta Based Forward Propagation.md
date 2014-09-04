@@ -77,18 +77,18 @@ Creation of a new node in the source component:
            <br />
              <b>ii.Forward Propagation of Changes</b>
            <br />
-            <p>Delta%20Based%20Forward%20Propagation%20Third%20CC
+            <p>
                In this step, the inconsistent parts in the correspondence component and the source component
                will be deleted and the modified elements from the target side will be transmitted using the
-               generated CC- and FT-rules for a delta based forward propagation process. A window like the
-               one below will pop up:
+               generated CC- and FT-rules for a delta based forward propagation process. After this process a
+               window like the one below will pop up:
             </p> 
-           <img src="https://github.com/de-tu-berlin-tfs/Henshpasstin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Third%20CC.png" alt="Delta Based Forward Propagation Third CC"><b>
+         <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Third%20CC.png" alt="Delta Based Forward Propagation Third CC">
        </li>
    </ol>
 <p><b>4. End Stage:</b> <br /></p>
-<p>Completed graph with source component, correspondence component and target component.</p>
-<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Propagation%20Finished.png" alt="State Based Propagation Finished">
+<p>Completed graph with source component, correspondence component and adapted target component.</p>
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delt%20Based%20Forward%20Propagation%20Third%20CC%20Graph.png" alt="Delt Based Forward Propagation Third CC Graph">
 <br />
 <b>Important: If there are no elements in the target component at the beginning of the process, the state
 based propagation has the same effects as the forward model translation </b>
