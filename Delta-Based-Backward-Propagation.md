@@ -35,7 +35,7 @@ already performed)</p>
 <p>Deletion of a node in the target component:
 </p>
 <br />
-<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Propagation%20Modification%201.png" alt="State Based Backward Propagation Change">
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Backward%20Propagation%20Modification%201.png" alt="State Based Backward Propagation Change">
 </p>
 <br />
 <p>
