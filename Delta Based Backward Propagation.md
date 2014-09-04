@@ -80,7 +80,7 @@ Creation of a new node in the Target component:
             <p>
                In this step, the inconsistent parts in the correspondence component and the source component
                will be deleted and the modified elements from the target side will be transmitted using the
-               generated CC- and FT-rules for a delta based forward propagation process. After this process a
+               generated CC- and BT-rules for a delta based backward propagation process. After this process a
                window like the one below will pop up:
             </p> 
          <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Third%20CC.png" alt="Delta Based Forward Propagation Third CC">
@@ -90,5 +90,4 @@ Creation of a new node in the Target component:
 <p>Completed graph with source component, correspondence component and adapted target component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delt%20Based%20Forward%20Propagation%20Third%20CC%20Graph.png" alt="Delt Based Forward Propagation Third CC Graph">
 <br />
-<b>Important: If there are no elements in the target component at the beginning of the process, the state
-based propagation has the same effects as the forward model translation </b>
+<b>Important: If there are no elements in the source component and the correspondence component at the beginning of the process, the delta based propagation has the same effects as the backward model translation. </b>
