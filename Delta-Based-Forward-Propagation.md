@@ -45,7 +45,7 @@ Creation of a new node in the source component:
 </p>
 <br />
 <b>3. State Based Backward Propagation</b> 
-<p>Execution and generation of a complete triple graph.</p>
+<p>Execution and generation of an adapted triple graph.</p>
    <ol>
        <li>Click the button described in <b>"Execution"</b> (see above).</li>
        <li>
@@ -55,24 +55,27 @@ Creation of a new node in the source component:
                   <b>The state based backward propagation is divided into two phases:</b>
                   </p>
                   <li>The<b> consistency check</b> where the consistent parts will be marked
-                      green and the inconsistent parts will be marked red and</li>
-                  <li>The <b>propagation of changes</b> where the source component is adapted to
-                      the target component</li> 
+                      green and the inconsistent parts will be marked red (<b>Attention:</b> This consistency
+                      check will only be applied on the already green marked parts)  and</li>
+                  <li>The <b>forward propagation of changes</b> where the target component is adapted to
+                      the source component.</li> 
               </ol>
            </p>
            <br />
            <b>i.The Consistency Check</b>
            <br />
            <p>
-              After the consisUnder Progresstency check has finished, a window like the one below will pop up:
+              After the consistency check has finished, a window like the one below will pop up:
           </p>
-           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20B.png" alt="State Based Backward Propagation Change">
-</p>ased%20Propagation%20Consistency%20Check.png" alt="State Based Propagation Consistency Check">
-           <p>This notification <b>lists the applied rules and whether the consistency check has been
-              successful. (If the consistency check is successful, no further rules will be applied and the
-              state based backward propagation will be finished)</p>
+           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Second%20CC.png" alt="Delta Based Forward Propagation Second CC">
+           <p>This notification lists the applied rules and whether the consistency check has been
+              successful.</p>
+           <p>After the finished consistency check, the inconsistent parts which were marked green before
+              are marked red, the unmarked (new) part remains unmarked.<br>
+              It could look like shown in the following picture:</p>
+            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Second%20CC%20Graph.png" alt="Delta Based Forward Propagation Second CC Graph">  
            <br />
-             <b>ii.Backward Propagation of Changes</b>
+             <b>ii.Forward Propagation of Changes</b>
            <br />
             <p>
                In this step, the inconsistent parts in the correspondence component and the source component
@@ -80,7 +83,7 @@ Creation of a new node in the source component:
                generated CC- and BT-rules for a state based backward propagation process. A window like the
                one below will pop up:
             </p> 
-           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Consistancy%20Check%20Second.png" alt="State Based Backward Propagation Consistancy Check"><b>
+           <img src="https://github.com/de-tu-berlin-tfs/Henshpasstin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Consistancy%20Check%20Second.png" alt="State Based Backward Propagation Consistancy Check"><b>
        </li>
    </ol>
 <p><b>4. End Stage:</b> <br /></p>
