@@ -83,7 +83,7 @@ Creation of a new node in the Target component:
                generated CC- and BT-rules for a delta based backward propagation process. After this process a
                window like the one below will pop up:
             </p> 
-         <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Third%20CC.png" alt="Delta Based Forward Propagation Third CC">
+         <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Backward%20Propagation%20Third%20CC.png" alt="Delta Based Forward Propagation Third CC">
        </li>
    </ol>
 <p><b>4. End Stage:</b> <br /></p>
