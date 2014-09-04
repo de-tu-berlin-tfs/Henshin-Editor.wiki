@@ -57,7 +57,7 @@ Creation of a new node in the source component:
                   <li>The<b> consistency check</b> where the consistent parts will be marked
                       green and the inconsistent parts will be marked red (<b>Attention:</b> This consistency
                       check will only be applied on the already green marked parts)  and</li>
-                  <li>The <b>forward propagation of changes</b> where the target component is adapted to
+                  <li>The <b>forward propagation of changes</b> where the targDelta%20Based%20Forward%20Propagation%20Third%20CCet component is adapted to
                       the source component.</li> 
               </ol>
            </p>
@@ -77,7 +77,7 @@ Creation of a new node in the source component:
            <br />
              <b>ii.Forward Propagation of Changes</b>
            <br />
-            <p>
+            <p>Delta%20Based%20Forward%20Propagation%20Third%20CC
                In this step, the inconsistent parts in the correspondence component and the source component
                will be deleted and the modified elements from the target side will be transmitted using the
                generated CC- and FT-rules for a delta based forward propagation process. A window like the
