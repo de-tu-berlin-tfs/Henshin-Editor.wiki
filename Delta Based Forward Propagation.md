@@ -80,10 +80,10 @@ Creation of a new node in the source component:
             <p>
                In this step, the inconsistent parts in the correspondence component and the source component
                will be deleted and the modified elements from the target side will be transmitted using the
-               generated CC- and BT-rules for a state based backward propagation process. A window like the
+               generated CC- and FT-rules for a delta based forward propagation process. A window like the
                one below will pop up:
             </p> 
-           <img src="https://github.com/de-tu-berlin-tfs/Henshpasstin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Consistancy%20Check%20Second.png" alt="State Based Backward Propagation Consistancy Check"><b>
+           <img src="https://github.com/de-tu-berlin-tfs/Henshpasstin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Third CC.png" alt="Delta Based Forward Propagation Third CC"><b>
        </li>
    </ol>
 <p><b>4. End Stage:</b> <br /></p>
