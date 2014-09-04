@@ -88,6 +88,6 @@ Creation of a new node in the Target component:
    </ol>
 <p><b>4. End Stage:</b> <br /></p>
 <p>Completed graph with source component, correspondence component and adapted target component.</p>
-<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Third%20CC%20Graph.png" alt="Delt Based Forward Propagation Third CC Graph">
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Backward%20Propagation%20Third%20CC%20Graph.png" alt="Delta Based Backward Propagation Third CC Graph">
 <br />
 <b>Important: If there are no elements in the source component and the correspondence component at the beginning of the process, the delta based backward propagation has the same effects as the backward model translation. </b>
