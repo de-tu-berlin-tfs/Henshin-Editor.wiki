@@ -12,7 +12,7 @@
 ## Effect
 
 <p>
-Assume, you have a consistent triple graph with source component, correspondence component and target component (all elements marked green/ with [tr]). Next you perform some modifications on the source component. Then, this tool propagates the changes to the target component using the generated CC-and BT-rules in a delta based forward propagation process:
+Assume, you have a consistent triple graph with source component, correspondence component and target component (all elements marked green/ with [tr]). Next you perform some modifications on the source component. Then, this tool propagates the changes to the target component using the generated CC-and FT-rules in a delta based forward propagation process:
 Only the elements initially marked green (with [tr]) of the triple graph are used in the first phase (consistency checking).<br>
 </p>
 
