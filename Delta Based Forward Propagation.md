@@ -18,14 +18,14 @@ Only the elements initially marked green (with [tr]) of the triple graph are use
 
 Therefore we can observe the following scenarios:
 <ul>
-    <li>User Modification: a user deletes and adds elements again in the source component. Effect: Old Elements (corresponding to the elements in the source component) will be deleted in the Target Component. New Elements (corresponding to the elements in the source component) will be created in the target component. </li>
+    <li>User Modification: a user deletes and adds elements again in the source component. Effect: Old Elements (corresponding to the elements in the source component) will be deleted in the target component. New Elements (corresponding to the elements in the source component) will be created in the target component. </li>
     <li>Modification: a user does not change some elements in the source component. Effect: No change for these elements.</li>   
 </ul>
 
 <p><b>1. Starting Position:</b> <br />
 <p><b>Input: </b> Consistent graph (<a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Consistency-Checking">Consistency Check </a> 
 already performed)</p>
- <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Concistency%20Check%20Before%20Delta%20Propagation%20.png" alt="Concistency Check Before Delta Propagation"></p>
+ <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Concistency%20Check%20Before%20Delta%20Propagation%20.png" alt="Consistency Check Before Delta Propagation"></p>
 <br />
 
 <b>2. Modification of the Source Component</b> 
@@ -52,12 +52,12 @@ Creation of a new node in the source component:
            <p>
               <ol>
                   <p>
-                  <b>The state based backward propagation is divided into two phases:</b>
+                  <b>The delta based forward propagation is divided into two phases:</b>
                   </p>
                   <li>The<b> consistency check</b> where the consistent parts will be marked
                       green and the inconsistent parts will be marked red (<b>Attention:</b> This consistency
                       check will only be applied on the already green marked parts)  and</li>
-                  <li>The <b>forward propagation of changes</b> where the targDelta%20Based%20Forward%20Propagation%20Third%20CCet component is adapted to
+                  <li>The <b>forward propagation of changes</b> where the target component is adapted to
                       the source component.</li> 
               </ol>
            </p>
@@ -88,7 +88,6 @@ Creation of a new node in the source component:
    </ol>
 <p><b>4. End Stage:</b> <br /></p>
 <p>Completed graph with source component, correspondence component and adapted target component.</p>
-<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delt%20Based%20Forward%20Propagation%20Third%20CC%20Graph.png" alt="Delt Based Forward Propagation Third CC Graph">
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Third%20CC%20Graph.png" alt="Delta Based Forward Propagation Third CC Graph">
 <br />
-<b>Important: If there are no elements in the target component at the beginning of the process, the state
-based propagation has the same effects as the forward model translation </b>
+<b>Important: If there are no elements in the target component and the correspondence component at the beginning of the process, the delta based forward propagation has the same effects as the forward model translation. </b>
