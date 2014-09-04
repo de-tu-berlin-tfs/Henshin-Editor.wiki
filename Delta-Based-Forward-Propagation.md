@@ -8,7 +8,7 @@
         description of the effect below.)</td>
   </tr>
 </table>
-
+ 
 ## Effect
 
 <p>
@@ -83,7 +83,7 @@ Creation of a new node in the source component:
                generated CC- and FT-rules for a delta based forward propagation process. A window like the
                one below will pop up:
             </p> 
-           <img src="https://github.com/de-tu-berlin-tfs/Henshpasstin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Third CC.png" alt="Delta Based Forward Propagation Third CC"><b>
+           <img src="https://github.com/de-tu-berlin-tfs/Henshpasstin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Third%20CC.png" alt="Delta Based Forward Propagation Third CC"><b>
        </li>
    </ol>
 <p><b>4. End Stage:</b> <br /></p>
