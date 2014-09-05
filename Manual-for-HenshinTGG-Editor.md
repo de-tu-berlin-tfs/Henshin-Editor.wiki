@@ -16,7 +16,7 @@ The manual is under construction.
 <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Model-Integration">Model Integration </a></li>
 <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Consistency-Checking">Consistency Checking</li>
 </a>
-<li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/ModelSynchronisation"> Model synchronisation</a>
+<li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Model-Synchronisation"> Model synchronisation</a>
     <ul>
          <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/State-Based-Forward-Propagation"> State Based Forward Propagation </a></li>
          <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/State-Based-Backward-Propagation"> State Based Backward Propagation</a></li>
