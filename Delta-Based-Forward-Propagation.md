@@ -55,8 +55,8 @@ Creation of a new node in the source component:
                   <b>The delta based forward propagation is divided into two phases:</b>
                   </p>
                   <li>The<b> consistency check</b> where the consistent parts will be marked
-                      green and the inconsistent parts will be marked red (<b>Attention:</b> This consistency
-                      check will only be applied on the already green marked parts)  and</li>
+                      green and the inconsistent parts will be marked red (<b>Attention:</b> This
+                      consistency check will only be applied on the already green marked parts)  and</li>
                   <li>The <b>forward propagation of changes</b> where the target component is adapted to
                       the source component.</li> 
               </ol>
@@ -78,10 +78,10 @@ Creation of a new node in the source component:
              <b>ii.Forward Propagation of Changes</b>
            <br />
             <p>
-               In this step, the inconsistent parts in the correspondence component and the source component
-               will be deleted and the modified elements from the target side will be transmitted using the
-               generated CC- and FT-rules for a delta based forward propagation process. After this process a
-               window like the one below will pop up:
+               In this step, the inconsistent parts in the correspondence component and the target
+               component will be deleted and the modified elements from the source side will be
+               transmitted using the generated CC- and FT-rules for a delta based forward propagation
+               process. After this process a window like the one below will pop up:
             </p> 
          <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Forward%20Propagation%20Third%20CC.png" alt="Delta Based Forward Propagation Third CC">
        </li>
