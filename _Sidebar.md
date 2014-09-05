@@ -1,6 +1,6 @@
 <b>Contents</b>
 <br>
-<a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Manual-for-HenshinTGG-Editor"> Manual for HenshinTGG Editor</a>
+<a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki"> Home</a>
 
 
 <a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Manual-for-HenshinTGG-Editor"> Manual for HenshinTGG Editor</a>
