@@ -83,8 +83,8 @@ In this window, you will specify the nodes' type. In the list shown at the begin
 
 <table>
        <tr>
-           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Edge%20Button.png" alt="Edge Button"></td>
-           <td>Edge Creation Button</td>   
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Attribute%20Creation%20Button.png" alt="Attribute Creation Button"></td>
+           <td>Attribute Creation Button</td>   
            <td>
                fdgdffds
                <ul>
