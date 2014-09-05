@@ -96,3 +96,4 @@ In this window, you will specify the nodes' type. In the list shown at the begin
            </td>    
        </tr>
 </table>
+<b>Which attributes exist and where they can be placed is defined in the previously designed and imported metamodels.</b>
