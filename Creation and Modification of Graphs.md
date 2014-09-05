@@ -42,7 +42,7 @@ Nodes, edges and attributes can be integrated in the graph by selecting the desi
                If the creation at the chosen position is or is not possible, will be shown by:
                <ul>
                    <li>a small white X if it is not possible, or</li>
-                   <li>by a small rectangle with a plus in the middle of it if it is possible</li>
+                   <li>by a small rectangle with a plus in the middle of it if it is possible.</li>
                </ul>  
            </td>    
        </tr>
