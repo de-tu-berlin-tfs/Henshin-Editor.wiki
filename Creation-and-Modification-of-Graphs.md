@@ -3,7 +3,6 @@
 
 ## Selection of Elements
 There are two options given in the sidebar for the selection of elements in the Graph:
-
 <p>
 <table>
        <tr>
@@ -41,7 +40,7 @@ Nodes, edges and attributes can be integrated in the graph by selecting the desi
                one of the three components.
                Whether the creation at the chosen position is or is not possible will be shown by:
                <ul>
-                   <li>a small white X if it is not possible, or</li>
+                   <li>a small white cross if it is not possible, or</li>
                    <li>by a small rectangle with a plus in the middle of it if it is possible.</li>
                </ul>  
            </td>    
@@ -71,7 +70,7 @@ In this window, you will specify the nodes' type. In the list shown at the begin
                Whether the creation of the connection between the two nodes is or is not possible will be
                shown by: 
                <ul>
-                   <li>a small white X if it is not possible, or</li>
+                   <li>a small white cross if it is not possible, or</li>
                    <li>by a small rectangle with a plus in the middle of it if it is possible.</li>
                </ul> 
            </td>    
@@ -86,9 +85,12 @@ In this window, you will specify the nodes' type. In the list shown at the begin
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Attribute%20Creation%20Button.png" alt="Attribute Creation Button"></td>
            <td>Attribute Creation Button</td>   
            <td>
-               fdgdffds
+               In order to create attributes for nodes in the graph, you need to select the button that is
+               described above. Afterwards, click on a node to insert an attribute.<br>
+               Whether the creation of the attribute is or is not possible will be
+               shown by: 
                <ul>
-                   <li>a small white X if it is not possible, or</li>
+                   <li>a small white cross if it is not possible, or</li>
                    <li>by a small rectangle with a plus in the middle of it if it is possible.</li>
                </ul> 
            </td>    
