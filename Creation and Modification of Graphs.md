@@ -14,7 +14,7 @@ There are two options given in the sidebar for the selection of elements in the 
            <td>
                <p>If you have chosen this Button, you are able to select any element in the Graph by
                   clicking on it. You can select several elements by holding the Ctrl-Key and clicking on
-                  the favoured Elements </p>
+                  the favoured Elements. </p>
            </td>    
        </tr>
        <tr>
@@ -22,7 +22,7 @@ There are two options given in the sidebar for the selection of elements in the 
            <td>Nodes Only Select Button</td>   
            <td>
                <p>If you have chosen this Button, you are able to select nodes only. You can select
-                  several elements by holding the Ctrl-Key and clicking on the favoured Elements</p>
+                  several elements by holding the Ctrl-Key and clicking on the favoured Elements.</p>
            </td>    
        </tr>
 </table>
