@@ -18,8 +18,8 @@ Only the elements initially marked green (with [tr]) of the triple graph are use
 
 Therefore we can observe the following scenarios:
 <ul>
-    <li>User Modification: a user deletes and adds elements again in the target component. Effect: Old elements (corresponding to the elements in the target component) will be deleted in the source component. New elements (corresponding to the elements in the target component) will be created in the source component.</li>
-    <li>Modification: a user does not change some elements in the target component. Effect: No change for these elements.</li>   
+    <li>User modification with recreation: a user deletes and adds elements again in the source component. Effect: old elements (corresponding to the recreated elements in the source component) will be deleted in the target component. New elements (corresponding to the elements in the source component) will be created in the target component. </li>
+    <li>All other Modifications: additions and deletions that do not overlap (no recreation) are propagated to the target component. Effect: No change for preserved elements.</li>   
 </ul>
 
 <p><b>1. Starting Position:</b> <br />
