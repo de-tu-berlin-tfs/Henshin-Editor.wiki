@@ -44,7 +44,7 @@ Creation of a new node in the source component:
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Propagation%20Modification%202.png" alt="State Based Backward Propagation Change">
 </p>
 <br />
-<b>3. State Based Backward Propagation</b> 
+<b>3. Delta Based Backward Propagation</b> 
 <p>Execution and generation of an adapted triple graph.</p>
    <ol>
        <li>Click the button described in <b>"Execution"</b> (see above).</li>
