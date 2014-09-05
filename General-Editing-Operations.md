@@ -21,7 +21,7 @@
     </td>    
    </tr>
    <tr>
-     <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Align%20Buttons.png" alt="Align Buttons">
+     <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Align%20Buttons.png" alt="Align Buttons">
      </td>
      <td>Align Buttons</td>
      <td> <p>To adjust the position of the nodes you have to select at least 2 of them. After you did the
@@ -29,10 +29,10 @@
           will be performed referring to the position of the red marked node. (picture below).</p>
 <table cellpadding="0px" border="0px">
     <tr>
-        <td>
+        <td width="100px">
           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Marking%20Nodes.png" width="100%" alt="Marking Nodes">
         </td>
-        <td>
+        <td width="100px">
           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Marked%20for%20Aligning.png" width="100%" alt="Marked for Aligning">
         </td>
    </tr>
@@ -63,7 +63,7 @@
      
    </tr>
    <tr>
-        <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Automatic%20Tree%20Layout%20Button.png" alt="Automatic Tree Layout Button">
+        <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Automatic%20Tree%20Layout%20Button.png" alt="Automatic Tree Layout Button">
         </td>
         <td>Auto- matic Tree Layout Button</td>
         <td>By pressing this button you create an automatic tree layout which is optimized for the triple 
@@ -72,7 +72,7 @@
         </td>
    </tr>
    <tr>
-        <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Show%20Grid.png" alt="Show Grid">
+        <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Show%20Grid.png" alt="Show Grid">
         </td>
         <td>Show Grid Button</td>
         <td>Shows a Grid for better orientation and precise positioning.</td>
@@ -85,7 +85,7 @@
 
 <table>
        <tr>
-            <td width="20%"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Remove%20Markers%20Button.png" alt="Remove Markers Button"></td>
+            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Remove%20Markers%20Button.png" alt="Remove Markers Button"></td>
             <td>Remove Markers Button</td>
             <td>This button is used for the removal of every mark in the graph. 
                 Nodes can be marked with:
