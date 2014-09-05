@@ -78,3 +78,19 @@ In this window, you will specify the nodes' type. In the list shown at the begin
        </tr>
 </table>
 <b>In which directions the connections can exist and whether they can exist is defined in the previously designed and imported metamodels.</b>
+<br />
+### Creation of an Attribute
+
+<table>
+       <tr>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Edge%20Button.png" alt="Edge Button"></td>
+           <td>Edge Creation Button</td>   
+           <td>
+               fdgdffds
+               <ul>
+                   <li>a small white X if it is not possible, or</li>
+                   <li>by a small rectangle with a plus in the middle of it if it is possible.</li>
+               </ul> 
+           </td>    
+       </tr>
+</table>
