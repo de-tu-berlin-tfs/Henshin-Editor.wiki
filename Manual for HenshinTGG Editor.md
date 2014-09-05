@@ -1,7 +1,7 @@
 The manual is under construction.
 ## Development
 <ol>
-<li></li>
+<li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Import-of-Meta-Models">Import of Meta Models</a></li>
 </ol>
 
 ## Execution
