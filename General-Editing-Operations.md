@@ -29,10 +29,10 @@
           will be performed referring to the position of the red marked node. (picture below).</p>
 <table cellpadding="0px" border="0px">
     <tr>
-        <td width="100px">
+        <td>
           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Marking%20Nodes.png" width="100%" alt="Marking Nodes">
         </td>
-        <td width="100px">
+        <td>
           <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Marked%20for%20Aligning.png" width="100%" alt="Marked for Aligning">
         </td>
    </tr>
