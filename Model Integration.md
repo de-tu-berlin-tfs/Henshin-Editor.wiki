@@ -2,7 +2,7 @@
 
 <table border="1">
   <tr>
-    <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Integration%20Button.png" alt="Integration Button"></td>
+    <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Integration%20Button.png" alt="Integration Button"></td>
     <td>Integration Button</td>
     <td>Selecting this button causes the start of the integration process. (You can find a detailed 
         description of the effect below.)</td>
