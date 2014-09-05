@@ -45,7 +45,7 @@ Assume, you have a triple graph with source component, correspondence component 
            <br />
            <p>
            After the consistency check has finished, a similar window will pop up:
-           </p>
+           </p>where particular elements are or are not permitted.
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Propagation%20Consistency%20Check.png" alt="State Based Propagation Consistency Check">
            <p>This notification lists the applied rules and whether the consistency check has been
               successful. (If the consistency check is successful, no further rules will be applied and the
@@ -55,8 +55,8 @@ Assume, you have a triple graph with source component, correspondence component 
            <br />
             <p>
                In this step, the inconsistent parts in the source component will be deleted and the
-               inconsistent Parts from the Source Side will be transmitted considering the given rules for a
-               forward propagation process. A similar window will pop up:
+               inconsistent Parts from the Source Side will be transmitted considering the given rules for
+               a forward propagation process. A similar window will pop up:
            <p> 
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Consistancy%20Check%20Second.png" alt="State Based Consistancy Check Second">
        </li>
@@ -65,6 +65,5 @@ Assume, you have a triple graph with source component, correspondence component 
 <p>Completed graph with Source Component, Corresponding Component and Target Component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Propagation%20Finished.png" alt="State Based Propagation Finished">
 <br />
-<b>Important: If there are no elements in the target component at the beginning of the process, the state
-based propagation has the same effects as the forward model translation </b>
+<b>Important: If there are no elements in the correspondence component and the target component at the beginning of the process, the state based propagation has the same effects as the forward model translation </b>
 
