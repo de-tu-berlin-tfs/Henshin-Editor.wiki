@@ -25,7 +25,7 @@ There are two options given in the sidebar for the selection of elements in the 
        </tr>
 </table>
 </p>
-
+<br />
 ## Creation of Nodes, Edges and Attributes
 <p>
 Nodes, edges and attributes can be integrated in the graph by selecting the desired element in the sidebar and inserting it in the favoured position. <b>The previously designed and imported metamodels determine whether elements are available and in which component they can be placed.</b>
@@ -53,6 +53,27 @@ After adding the node, the following window will pop up:
 </p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Node%20Type%20Selection%20Window.png" alt="Node Type Selection Window">
 <p>
-In this window, you will specify the nodes' type. In the list shown at the beginning, all the existing types are listed up. You are able to search for the desired type with typing in the name in the row on top of the window. <b>All the types beginning with an "E" are pre-defined types from 
+In this window, you will specify the nodes' type. In the list shown at the beginning, all the existing types are listed up. You are able to search for the desired type with typing in the name in the row on top of the window. <b> All the types beginning with an "E" are pre-defined types from 
 <a href="http://eclipse.org/modeling/emf/">EMF.</a></b>
 </p>
+
+### Creation of an Edge
+
+<table>
+       <tr>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Edge%20Button.png" alt="Edge Button"></td>
+           <td>Edge Creation Button</td>   
+           <td>
+               With this button selected, you are able to create edges between nodes.
+               In order to connect the nodes click with this button selected on one node. Following, click
+               on the node you would like to connect with the other. You can <b>only</b> connect nodes 
+               with each other.<br>
+               Whether the creation of the connection between the two nodes is or is not possible will be
+               shown by: 
+               <ul>
+                   <li>a small white X if it is not possible, or</li>
+                   <li>by a small rectangle with a plus in the middle of it if it is possible.</li>
+               </ul> 
+           </td>    
+       </tr>
+</table>
