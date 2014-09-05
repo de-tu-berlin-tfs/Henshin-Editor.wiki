@@ -27,7 +27,7 @@ There are two options given in the sidebar for the selection of elements in the 
 <br />
 ## Creation of Nodes, Edges and Attributes
 <p>
-Nodes, edges and attributes can be integrated in the graph by selecting the desired element in the sidebar and inserting it in the favoured position. <b>The previously designed and imported metamodels determine whether elements are available and in which component they can be placed.</b>
+Nodes, edges and attributes can be integrated in the graph by selecting the desired element in the sidebar and inserting it in the favoured position. <b>The previously designed and imported metamodels determine which elements are available and in which component they can be placed.</b>
 </p>
 ### Creation of a Node
 <p>
