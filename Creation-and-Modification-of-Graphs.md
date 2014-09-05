@@ -48,3 +48,6 @@ Nodes, edges and attributes can be integrated in the graph by selecting the desi
        </tr>
 </table>
 </p>
+<p>
+After adding the node, the following window will pop up:
+</p>
