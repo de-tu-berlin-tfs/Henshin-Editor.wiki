@@ -77,3 +77,4 @@ In this window, you will specify the nodes' type. In the list shown at the begin
            </td>    
        </tr>
 </table>
+<b>In which directions the connections can exist and whether they can exist is defined in the previously designed and imported metamodels.</b>
