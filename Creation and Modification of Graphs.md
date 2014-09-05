@@ -18,7 +18,7 @@ There are two options given in the sidebar for the selection of elements in the 
            </td>    
        </tr>
        <tr>
-           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Nodes%20Only%20Select%20Button" alt="Nodes Only Select Button"></td>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Nodes%20Only%20Select%20Button.png" alt="Nodes Only Select Button"></td>
            <td>Nodes Only Select Button</td>   
            <td>
                <p>If you have chosen this Button, you are able to select any element in the Graph by
