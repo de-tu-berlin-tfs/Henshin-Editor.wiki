@@ -55,8 +55,8 @@ Creation of a new node in the Target component:
                   <b>The delta based backward propagation is divided into two phases:</b>
                   </p>
                   <li>The<b> consistency check</b> where the consistent parts will be marked
-                      green and the inconsistent parts will be marked red (<b>Attention:</b> This consistency
-                      check will only be applied on the already green marked parts)  and</li>
+                      green and the inconsistent parts will be marked red (<b>Attention:</b> This
+                      consistency check will only be applied on the already green marked parts)  and</li>
                   <li>The <b>backward propagation of changes</b> where the source component is adapted to
                       the target component.</li> 
               </ol>
