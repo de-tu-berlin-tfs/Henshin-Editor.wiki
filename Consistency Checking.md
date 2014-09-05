@@ -26,15 +26,15 @@ In order to check the  consistency of the whole graph, this tool scans every par
    <ol>
        <li>Click the button that is described in <b>"Execution"</b> (see above).</li>
        <li><p>If the graph is entirely consistent, the consistency check will succeed and the following 
-              window will pop up: </p>
+              window will pop up:where particular elements are or are not permitted. </p>
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Consistency%20Check%20Succeeded.png" alt="Consistency Check Succeeded">
-           <p>This notification lists the applied Rules and whether the Consistency Check has been
+           <p>This notification lists the applied rules and whether the consistency check has been
               successful.</p>
            <br />
        </li>
    </ol>
 <p><b>3. End Stage:</b> <br /></p>
-<p>If the Graph is completely consistent it will be marked entirely green: </p>
+<p>If the graph is completely consistent it will be marked entirely green: </p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Green%20Marked%20Graph.png" alt="Green Marked Graph">
 <br />
 <br />
