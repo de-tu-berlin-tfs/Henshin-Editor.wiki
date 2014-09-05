@@ -84,7 +84,7 @@ In this window, you will specify the nodes' type. In the list shown at the begin
        <tr>
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Attribute%20Creation%20Button.png" alt="Attribute Creation Button"></td>
            <td>Attribute Creation Button</td>   
-           <td>
+         How many attributes can exist and whether they can exist  <td>
                In order to create attributes for nodes in the graph, you need to select the button that is
                described above. Afterwards, click on a node to insert an attribute.<br>
                Whether the creation of the attribute is or is not possible will be
@@ -96,4 +96,7 @@ In this window, you will specify the nodes' type. In the list shown at the begin
            </td>    
        </tr>
 </table>
+<p>After adding an attribute, a window like shown below will pop up: </p>
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Attribute%20Definition.png" alt="Attribute Definition">
+<p>In this window, you can select the type of the Attribute and which value it should include.</p>
 <b>Which attributes exist and where they can be placed is defined in the previously designed and imported metamodels.</b>
