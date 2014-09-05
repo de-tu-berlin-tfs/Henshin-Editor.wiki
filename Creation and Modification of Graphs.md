@@ -52,7 +52,7 @@ After adding the node, the following window will pop up:
 </p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Node%20Type%20Selection%20Window.png" alt="Node Type Selection Window">
 <p>
-In this window, you will specify the nodes' type. In the list shown at the beginning, all the existing types are listed up. You are able to search for the desired type with typing in the name in the row on top of the window. <b> All the types beginning with an "E" are pre-defined types from 
+In this window, you can select the nodes' type. In the list shown at the beginning, all the existing types are listed up. You are able to search for the desired type with typing in the name in the row on top of the window. <b> All the types beginning with an "E" are pre-defined types from 
 <a href="http://eclipse.org/modeling/emf/">EMF.</a></b>
 </p>
 
@@ -64,9 +64,9 @@ In this window, you will specify the nodes' type. In the list shown at the begin
            <td>Edge Creation Button</td>   
            <td>
                With this button selected, you are able to create edges between nodes.
-               In order to connect the nodes click with this button selected on one node. Following, click
-               on the node you would like to connect with the other. You can <b>only</b> connect nodes 
-               with each other.<br>
+               In order to connect the nodes click this button to select it. Thereafter, click at first on
+               the node that shall become the source of the edge and then on the node that shall become
+               the target of the edge. You can <b>only</b> connect nodes with each other.<br>
                Whether the creation of the connection between the two nodes is or is not possible will be
                shown by: 
                <ul>
@@ -84,7 +84,6 @@ In this window, you will specify the nodes' type. In the list shown at the begin
        <tr>
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Attribute%20Creation%20Button.png" alt="Attribute Creation Button"></td>
            <td>Attribute Creation Button</td>   
-         How many attributes can exist and whether they can exist  <td>
                In order to create attributes for nodes in the graph, you need to select the button that is
                described above. Afterwards, click on a node to insert an attribute.<br>
                Whether the creation of the attribute is or is not possible will be
@@ -96,7 +95,7 @@ In this window, you will specify the nodes' type. In the list shown at the begin
            </td>    
        </tr>
 </table>
-<p>After adding an attribute, a window like shown below will pop up: </p>
+<p>After clicking on the node, a window like shown below will pop up: </p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Attribute%20Definition.png" alt="Attribute Definition">
 <p>In this window, you can select the type of the Attribute and which value it should include.</p>
 <b>Which attributes exist and where they can be placed is defined in the previously designed and imported metamodels.</b>
