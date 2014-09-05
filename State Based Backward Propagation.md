@@ -56,10 +56,10 @@ Assume, you have a triple graph with source component, correspondence component 
            <b>ii.Backward Propagation of Changes</b>
            <br />
             <p>
-               In this step, the inconsistent parts in the correspondence component and the source component
-               will be deleted and the modified elements from the target side will be transmitted using the
-               generated CC- and BT-rules for a state based backward propagation process. A window like the
-               one below will pop up:
+               In this step, the inconsistent parts in the correspondence component and the source
+               component will be deleted and the modified elements from the target side will be
+               transmitted using the generated CC- and BT-rules for a state based backward propagation
+               process. A window like the one below will pop up:
             </p> 
            <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Consistancy%20Check%20Second.png" alt="State Based Backward Propagation Consistancy Check"><b>
        </li>
@@ -68,5 +68,4 @@ Assume, you have a triple graph with source component, correspondence component 
 <p>Completed graph with source component, correspondence component and target component.</p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Propagation%20Finished.png" alt="State Based Propagation Finished">
 <br />
-<b>Important: If there are no elements in the target component at the beginning of the process, the state
-based propagation has the same effects as the forward model translation </b>
+<b>Important: If there are no elements in the source component and the correspondence component at the beginning of the process, the state based propagation has the same effects as the backward model translation </b>
