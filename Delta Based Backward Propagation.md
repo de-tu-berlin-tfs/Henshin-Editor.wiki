@@ -75,7 +75,10 @@ Creation of a new node in the Target component:
               It should look like shown in the following picture:</p>
             <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Delta%20Based%20Backward%20Propagation%20Second%20CC%20Graph.png" alt="Delta Based Backward Propagation Second CC Graph">  
            <br />
-             <b>ii.Forward Propagation of Changes</b>
+             <b>ii.F<ul>
+    <li>User Modification: a user deletes and adds elements again in the target component. Effect: Old elements (corresponding to the elements in the target component) will be deleted in the source component. New elements (corresponding to the elements in the target component) will be created in the source component.</li>
+    <li>Modification: a user does not change some elements in the target component. Effect: No change for these elements.</li>   
+</ul>Backward Propagation of Changes</b>
            <br />
             <p>
                In this step, the inconsistent parts in the correspondence component and the source component
