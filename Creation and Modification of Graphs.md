@@ -52,3 +52,6 @@ Nodes, edges and attributes can be integrated in the graph by selecting the desi
 After adding the node, the following window will pop up:
 </p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Node%20Type%20Selection%20Window.png" alt="Node Type Selection Window">
+<p>
+
+</p>
