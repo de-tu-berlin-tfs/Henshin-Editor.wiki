@@ -2,7 +2,7 @@
 
 <table border="1">
   <tr>
-    <td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Forward%20Tranformation.png" alt="Forward Transformation"></td>
+    <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Forward%20Tranformation.png" alt="Forward Transformation"></td>
     <td>Forward Transformation Button</td>
     <td>Selecting this button causes the start of the Forward Transformation. (You can find a detailed 
         description of the effect below.)</td>
