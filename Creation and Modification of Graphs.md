@@ -53,5 +53,6 @@ After adding the node, the following window will pop up:
 </p>
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Node%20Type%20Selection%20Window.png" alt="Node Type Selection Window">
 <p>
-
+In this window, you will specify the nodes' type. In the list shown at the beginning, all the existing types are listed up. You are able to search for the desired type with typing in the name in the row on top of the window. <b>All the types beginning with an "E" are pre-defined types from 
+<a href="http://eclipse.org/modeling/emf/">EMF.</a></b>
 </p>
