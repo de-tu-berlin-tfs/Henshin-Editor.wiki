@@ -10,17 +10,17 @@ There are two options given in the sidebar for the selection of elements in the 
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Select%20Button.png" alt="Select Button"></td>
            <td>Select Button</td>   
            <td>
-               <p>If you have chosen this Button, you are able to select any element in the Graph by
-                  clicking on it. You can select several elements by holding the Ctrl-Key and clicking on
-                  the favoured Elements. </p>
+               If you have chosen this Button, you are able to select any element in the Graph by
+               clicking on it. You can select several elements by holding the Ctrl-Key and clicking on
+               the favoured Elements. 
            </td>    
        </tr>
        <tr>
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Nodes%20Only%20Select%20Button.png" alt="Nodes Only Select Button"></td>
            <td>Nodes Only Select Button</td>   
            <td>
-               <p>If you have chosen this Button, you are able to select nodes only. You can select
-                  several elements by holding the Ctrl-Key and clicking on the favoured Elements.</p>
+               If you have chosen this Button, you are able to select nodes only. You can select
+               several elements by holding the Ctrl-Key and clicking on the favoured Elements.
            </td>    
        </tr>
 </table>
@@ -30,15 +30,20 @@ There are two options given in the sidebar for the selection of elements in the 
 <p>
 Nodes, edges and attributes can be integrated in the graph by selecting the desired element in the sidebar and inserting it in the favoured position. <b>The previously designed metamodel dictates which Elements are available and where particular elements are or are not permitted.</b>
 </p>
+### Creation of a Node
 <p>
 <table>
        <tr>
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Node%20Creation%20Button.png" alt="Node Creation Button"></td>
            <td>Node Creation Button</td>   
            <td>
-               <p>If you have chosen this Button, you are able to select any element in the Graph by
-                  clicking on it. You can select several elements by holding the Ctrl-Key and clicking on
-                  the favoured Elements. </p>
+               With this button selected, you are able to create nodes in the graph by clicking in
+               one of the three components.
+               If the creation at the chosen position is or is not possible, will be shown by:
+               <ul>
+                   <li>a small white X if it is not possible, or</li>
+                   <li>by a small rectangle with a plus in the middle of it if it is possible</li>
+               </ul>  
            </td>    
        </tr>
 </table>
