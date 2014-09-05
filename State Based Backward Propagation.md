@@ -2,10 +2,10 @@
 
 <table border="1">
   <tr>
-    <td> <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Button.png" alt="State Based Backward Propagation Button"></td>
+    <td width="100px"> <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/State%20Based%20Backward%20Propagation%20Button.png" alt="State Based Backward Propagation Button"></td>
     <td>State Based Backward Propagation Button</td>
-    <td>Selecting this button causes the start of a state based backward propagation. (You can find a detailed
-        description of the effect below.)</td>
+    <td>Selecting this button causes the start of a state based backward propagation. (You can find a
+        detailed description of the effect below.)</td>
   </tr>
 </table>
 
