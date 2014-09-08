@@ -1,7 +1,8 @@
 The manual is under construction.
 ## Development
 <ol>
-<li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Import-of-Meta-Models">Import of Meta Models</a></li>
+<li><!--<a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Import-of-Meta-Models">-->
+Import of Meta Models</a></li>
 <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Rules"> Creation and Modification of Rules</li>
 <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Generation-of-Operational-Rules">Generation of Operational Rules</a></li>
 <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Graphs"> Creation and Modification of Graphs</li>
