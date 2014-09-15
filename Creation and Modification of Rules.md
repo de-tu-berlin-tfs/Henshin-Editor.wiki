@@ -7,12 +7,12 @@ UNDER CONSTRUCTION...
 
 In the tree view of HenshinTGG are five kinds of rule folders:
 * RuleFolder containing triple rules
-* FTRuleFolder containing forward translation rules
-* BTRuleFolder containing backward translation rules
-* CCRuleFolder containing consistency checking rules
-* ITRuleFolder containing integration rules
+* FTRuleFolder containing forward translation rules (FT) 
+* BTRuleFolder containing backward translation rules (BT) 
+* CCRuleFolder containing consistency checking rules (CC) 
+* ITRuleFolder containing integration rules (IT) 
 
-In the following, we describe the creation of triple rules. Note: In general, FT, BT, CC and IT rules will be generated but can be modified similar to normal rules, but the modification is restricted.
+In the following, we describe the creation of triple rules. Note: In general, FT, BT, CC and IT rules will be generated. They can be modified similar to triple rules, but the modification is restricted.
 
 In the context menu of the "RuleFolder" there are the following options for the creation of rules and the creation and modification of rule folders.
 
@@ -37,7 +37,7 @@ In the context menu of the "RuleFolder" there are the following options for the 
        <tr>
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_Copy.png" alt="Context Menu Button for Copying a Rule Folder"></td>
            <td>Context Menu Button for Copying a Rule Folder</td>   
-           <td>To copy the complete rule folder, select the context menu entry "Copy" after clicking of the rule folder. 
+           <td>To copy the complete rule folder, select the context menu entry "Copy" after clicking on the rule folder. 
            </td>    
        </tr>
 
@@ -57,3 +57,78 @@ In the context menu of each rule there are the following options for the creatio
 
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_in_TreeView.png" alt="Context Menu of a Rule in Tree View">
 
+<p>
+<table>
+       <tr>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_Copy.png" alt="Context Menu Button for Copying a Rule"></td>
+           <td>Context Menu Button for Copying a Rule</td>   
+           <td>To copy a rule, select the context menu entry "Copy" after clicking on the corresponding rule. 
+           </td>    
+       </tr>
+
+       <tr>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_Cut.png" alt="Context Menu Button for Cutting a Rule"></td>
+           <td>Context Menu Button for Cutting a Rule</td>   
+           <td>To cut a rule, select the context menu entry "Cut" after clicking on the corresponding rule. 
+           </td>    
+       </tr>
+
+       <tr>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_Paste.png" alt="Context Menu Button for Pasting a Rule"></td>
+           <td>Context Menu Button for Pasting a Rule</td>   
+           <td>After performing the "Copy" or "Cut" operation (see options above), you can paste the rule in selecting the "Paste" entry in the context menu of the corresponding folder. Attention after copying rules: The new rule will be created with the same name.
+           </td>    
+       </tr>
+
+
+       <tr>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_Rename.png" alt="Context Menu Button for Renaming a Rule"></td>
+           <td>Context Menu Button for Renaming a Rule</td>   
+           <td>After selecting this option, you can enter a new name of the rule. The name can consist of an arbitrary string (including special characters). You can also edit the rule name, if you click on it and press F2.
+           </td>    
+       </tr>
+
+       <tr>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_Delete.png" alt="Context Menu Button for Deleting a Rule"></td>
+           <td>Context Menu Button for Deleting a Rule</td>   
+           <td>In order to delete a rule, select the corresponding rule and press "Delete".
+           </td>    
+       </tr>
+
+<!-- ############################################### -->
+<!-- TODO Continue here -->
+<!-- TODO Add missing screenshots -->
+<!-- ############################################### -->
+
+
+       <tr>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_NAC.png" alt="Context Menu Button for Creating a NAC"></td>
+           <td>Context Menu Button for Creating a NAC</td>   
+           <td>
+           </td>    
+       </tr>
+
+       <tr>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_Validate.png" alt="Context Menu Button for Validating a Rule"></td>
+           <td>Context Menu Button for Validating a Rule</td>   
+           <td>
+           </td>    
+       </tr>
+
+       <tr>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_Parameter.png" alt="Context Menu Button for Creating a Parameter"></td>
+           <td>Context Menu Button for Creating a Parameter</td>   
+           <td>
+           </td>    
+       </tr>
+
+       <tr>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_AttrCond.png" alt="Context Menu Button for Creating an Attribute Condiation"></td>
+           <td>Context Menu Button for Creating an Attribute Condition</td>   
+           <td>
+           </td>    
+       </tr>
+
+</table>
+</p>
+<br />
