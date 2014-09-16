@@ -1,6 +1,10 @@
 UNDER CONSTRUCTION...
 
+***
+
+
 #Creation and Modification of Rules
+In the following, we describe editing operations on rule folders and on rules. Options in the context menu of a rule folder or a rule, respectively, that we do not address in this part, are no editing operations.
 <br /> 
 
 ## Context Menu of a Rule Folder 
