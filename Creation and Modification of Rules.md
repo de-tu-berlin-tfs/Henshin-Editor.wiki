@@ -142,6 +142,11 @@ Example Rule Age2Nothing, visualisation
 </p>
 <br />
 
+## Workflow for Creating a Rule
+
+
+UNDER CONSTRUCTION...
+
 
 <!-- ############################################### -->
 <!-- TODO Continue here -->
