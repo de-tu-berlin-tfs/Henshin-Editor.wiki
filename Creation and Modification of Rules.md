@@ -93,7 +93,7 @@ In the context menu of each rule there are the following options for the creatio
        </tr>
 
        <tr>
-           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_Delete.png" alt="Context Menu Button for Deleting a Rule"></td>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_Delete.png" alt="Context Menu Button for Deleting a Rule"></td>
            <td>Context Menu Button for Deleting a Rule</td>   
            <td>In order to delete a rule, select the corresponding rule and press "Delete".
            </td>    
@@ -106,28 +106,28 @@ In the context menu of each rule there are the following options for the creatio
 
 
        <tr>
-           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_NAC.png" alt="Context Menu Button for Creating a NAC"></td>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_CreateNAC.png" alt="Context Menu Button for Creating a NAC"></td>
            <td>Context Menu Button for Creating a NAC</td>   
            <td>
            </td>    
        </tr>
 
        <tr>
-           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_Validate.png" alt="Context Menu Button for Validating a Rule"></td>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_Validate.png" alt="Context Menu Button for Validating a Rule"></td>
            <td>Context Menu Button for Validating a Rule</td>   
            <td>
            </td>    
        </tr>
 
        <tr>
-           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_Parameter.png" alt="Context Menu Button for Creating a Parameter"></td>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_Parameter.png" alt="Context Menu Button for Creating a Parameter"></td>
            <td>Context Menu Button for Creating a Parameter</td>   
            <td>
            </td>    
        </tr>
 
        <tr>
-           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_AttrCond.png" alt="Context Menu Button for Creating an Attribute Condiation"></td>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_AttrCond.png" alt="Context Menu Button for Creating an Attribute Condiation"></td>
            <td>Context Menu Button for Creating an Attribute Condition</td>   
            <td>
            </td>    
