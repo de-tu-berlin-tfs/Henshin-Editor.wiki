@@ -99,40 +99,51 @@ In the context menu of each rule there are the following options for the creatio
            </td>    
        </tr>
 
-<!-- ############################################### -->
-<!-- TODO Continue here -->
-<!-- TODO Add missing screenshots -->
-<!-- ############################################### -->
-
-
        <tr>
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_CreateNAC.png" alt="Context Menu Button for Creating a NAC"></td>
            <td>Context Menu Button for Creating a NAC</td>   
-           <td>
+           <td>If you want to create a negative application condition (NAC) for that rule, select this option. Afterwards, a NAC with the default name "NAC1" will be created. You can change the name. Each rule is able to contain 0 to * NACs. All NACs of a rule are combined with the OR operator.
            </td>    
        </tr>
 
        <tr>
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_Validate.png" alt="Context Menu Button for Validating a Rule"></td>
            <td>Context Menu Button for Validating a Rule</td>   
-           <td>
+           <td>Each rule can be validated following EMF guidelines in choosing this option. This means, that a rule is valid if all nodes created by this rule have one containment edge to another node. (I.e., Rule that create root nodes will be invalid.)<br />
+               The rule validation check is just for your information. It has no influence on any rule application or FT/BT/IT/CC rule generation.
            </td>    
        </tr>
 
        <tr>
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_Parameter.png" alt="Context Menu Button for Creating a Parameter"></td>
            <td>Context Menu Button for Creating a Parameter</td>   
-           <td>
+           <td>If parameters should be used within the rule, then select this rule and choose this option. Afterwards, the parameter name can be entered.
            </td>    
        </tr>
 
        <tr>
-           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_AttrCond.png" alt="Context Menu Button for Creating an Attribute Condiation"></td>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_AttrCond.png" alt="Context Menu Button for Creating an Attribute Condition"></td>
            <td>Context Menu Button for Creating an Attribute Condition</td>   
-           <td>
+           <td>Rule can be equipped with attribute conditions. For that, click on the rule and select this option from the context menu. In HenshinTGG attribute conditions follow the syntax of JavaScript. The following images illustrate an example. The first image shows the rule in the tree view. The second image in the visual editor. Rule `Age2Nothing` has one attribute `a` which is used as parameter for attribute `age`. The attribute condition `a!=0` means that the rule will be applied to nodes where the age is set to a value that is not 0.
+<br />
+<table>
+<tr>
+<td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_Example.PNG" alt="Example Rule part 1"></td>
+<td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_example2.PNG" alt="Example Rule part 2"></td>
+</tr>
+<tr>
+<td>Example Rule Age2Nothing, tree view</td>
+<td>Example Rule Age2Nothing, visualisation</td>
+</table>
            </td>    
        </tr>
 
 </table>
 </p>
 <br />
+
+
+<!-- ############################################### -->
+<!-- TODO Continue here -->
+<!-- TODO Add missing screenshots -->
+<!-- ############################################### -->
