@@ -127,13 +127,18 @@ In the context menu of each rule there are the following options for the creatio
            <td>Rule can be equipped with attribute conditions. For that, click on the rule and select this option from the context menu. In HenshinTGG attribute conditions follow the syntax of JavaScript. The following images illustrate an example. The first image shows the rule in the tree view. The second image in the visual editor. Rule `Age2Nothing` has one attribute `a` which is used as parameter for attribute `age`. The attribute condition `a!=0` means that the rule will be applied to nodes where the age is set to a value that is not 0.
 <br />
 <table>
-<tr>
-<td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_Example.PNG" alt="Example Rule part 1"></td>
-<td><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_example2.PNG" alt="Example Rule part 2"></td>
-</tr>
-<tr>
-<td>Example Rule Age2Nothing, tree view</td>
-<td>Example Rule Age2Nothing, visualisation</td>
+<tr><td>
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_Example.PNG" alt="Example Rule part 1">
+</td></tr>
+<tr><td>
+Example Rule Age2Nothing, tree view
+</td></tr>
+<tr><td>
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_example2.PNG" alt="Example Rule part 2">
+</td></tr>
+<tr><td>
+Example Rule Age2Nothing, visualisation
+</td></tr>
 </table>
            </td>    
        </tr>
