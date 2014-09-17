@@ -1,8 +1,3 @@
-UNDER CONSTRUCTION...
-
-***
-
-
 #Creation and Modification of Rules
 In the following, we describe editing operations on rule folders and on rules. Options in the context menu of a rule folder or a rule, respectively, that we do not address in this part, are no editing operations.
 <br /> 
@@ -124,7 +119,7 @@ In the context menu of each rule there are the following options for the creatio
        <tr>
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_AttrCond.png" alt="Context Menu Button for Creating an Attribute Condition"></td>
            <td>Context Menu Button for Creating an Attribute Condition</td>   
-           <td>Rule can be equipped with attribute conditions. For that, click on the rule and select this option from the context menu. In HenshinTGG attribute conditions follow the syntax of JavaScript. The following images illustrate an example. The first image shows the rule in the tree view. The second image in the visual editor. Rule `Age2Nothing` has one attribute `a` which is used as parameter for attribute `age`. The attribute condition `a!=0` means that the rule will be applied to nodes where the age is set to a value that is not 0.
+           <td>Rule can be equipped with attribute conditions. For that, click on the rule and select this option from the context menu. In HenshinTGG attribute conditions follow the syntax of JavaScript. The following images illustrate an example. The first image shows the rule in the tree view. The second image in the visual editor. Rule <code>Age2Nothing</code> has one attribute <code>a</code> which is used as parameter for attribute <code>age</code>. The attribute condition <code>a!=0</code> means that the rule will be applied to nodes where the age is set to a value that is not 0.
 <br />
 <table>
 <tr><td>
