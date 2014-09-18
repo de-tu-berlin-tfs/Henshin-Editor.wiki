@@ -1,4 +1,4 @@
-#Creation and Modification of Rules
+# Creation and Modification of Rules
 In the following, we describe editing operations on rule folders and on rules. Options in the context menu of a rule folder or a rule, respectively, that we do not address in this part, are no editing operations.
 <br /> 
 
@@ -144,11 +144,22 @@ Example Rule Age2Nothing, visualisation
 
 ## Workflow for Creating a Rule
 
+Follow the following steps for creating a rule:
 
-UNDER CONSTRUCTION...
-
-
+* Create a rule using the context menu of the rule folder (see above).
+* Edit the rule according to the description in [Creation and Modification of Graphs](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Graphs)
+* For nodes, attributes or edges, respectively, which should be created, add the <code><++></code> marker. (See subsection below).
 <!-- ############################################### -->
 <!-- TODO Continue here -->
 <!-- TODO Add missing screenshots -->
 <!-- ############################################### -->
+* ...
+
+### Special operations for editing triple rules
+
+* <++> marker
+* mappings
+
+UNDER CONSTRUCTION...
+
+
