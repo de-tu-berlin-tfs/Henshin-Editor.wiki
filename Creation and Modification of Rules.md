@@ -149,10 +149,12 @@ Follow the following steps for creating a rule:
 * Create a rule using the context menu of the rule folder (see above).
 * Edit the rule according to the description in [Creation and Modification of Graphs](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Graphs)
 * For nodes, attributes or edges, respectively, which should be created, add the <code><++></code> marker. (See subsection below).
+
 <!-- ############################################### -->
 <!-- TODO Continue here -->
 <!-- TODO Add missing screenshots -->
 <!-- ############################################### -->
+
 * ...
 
 ### Special operations for editing triple rules
