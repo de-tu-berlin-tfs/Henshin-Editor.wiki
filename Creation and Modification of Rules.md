@@ -154,12 +154,12 @@ Follow the following steps for creating a rule:
 
 * If you need negative application conditions (NACs), add the number of desired NACs and edit each NAC according to the description in [Creation and Modification of Graphs](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Graphs). Afterwards, add mappings from the rule to the NAC ([see subsection below](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Rules#special-operations-for-editing-triple-rules)).
 
-* If desired, add a parameter. In the rule, you can use the parameter in assigning its name to an attribute value. An example is illustrated in the following image, where the parameter <code>in_name</code> is used in triple rule <code>Name2Name</code>.<br />
+* If desired, add a parameter. In the rule, you can use the parameter in assigning its name to an attribute value. An example is illustrated in the following image, where the parameter <code>in_name</code> is used in triple rule <i>Name2Name</i>.<br />
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Example_Parameter.png" alt="Example Parameter in_name in Rule Name2Name">
 
 * If you need an attribute condition, add one using JavaScript syntax. For an example see the following screenshot. An attribute condition can be entered in the following ways:
   * Enter the attribute condition directly after creating the condition, or click on the attribute condition and press F2.
-  * Enter the attribute condition in the _Properties_ view of the attribute condition element. To open this view, click on the condition and go to tab "Properties". (In case this view is not open, go to Eclipse -> Window -> Show View -> Properties). In the Properties view, the following information can be entered:
+  * Enter the attribute condition in the <i>Properties</i> view of the attribute condition element. To open this view, click on the condition and go to tab "Properties". (In case this view is not open, go to Eclipse -> Window -> Show View -> Properties). In the Properties view, the following information can be entered:
     * <code>name</code> - name of the condition (String, optional)
     * <code>description</code> - detailed description of a condition (String, optional)
     * <code>conditionText</code> - attribute condition using JavaScript notation (mandatory)
@@ -169,21 +169,21 @@ Follow the following steps for creating a rule:
 
 ### Special operations for editing triple rules
 
-In the palette, there are two entries for editing triple rules: one option for adding <++>-marker and one for adding mappings.
+In the palette, there are two entries for editing triple rules: one option for adding <code><++></code>-markers and one for adding mappings.
 
 <p>
 <table>
        <tr>
-           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Marking_Button.png" alt="Palette Entry for Marking Rule Elements with <++>"></td>
-           <td>Palette Entry for Marking Rule Elements with <++></td>   
-           <td>In order to mark nodes, attributes or edges, respectively, which should be added by this rule, use the <code>++</code> option from the _Palette_.
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Marking_Button.png" alt="Palette Entry for Marking Rule Elements with <code>++</code>"></td>
+           <td>Palette Entry for Marking Rule Elements with <code>++</code></td>   
+           <td>In order to mark nodes, attributes or edges, respectively, which should be added by this rule, use the <code>++</code> option from the <i>Palette</i>.
            </td>
        </tr>
 
        <tr>
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Mapping_Button.png" alt="Palette Entry for Mapping between NAC and Rule"></td>
            <td>Palette Entry for Mapping between NAC and Rule</td>   
-           <td>If a triple rule has (one or more) NACs, mappings are often necessary between nodes of the rule and nodes in the NAC(s) of the triple rule. For that select the mapping option from the _Palette_. Then, the mapping can be added according to the example shown in the following images.
+           <td>If a triple rule has (one or more) NACs, mappings are often necessary between nodes of the rule and nodes in the NAC(s) of the triple rule. For that select the mapping option from the <i>Palette</i>. Then, the mapping can be added according to the example shown in the following images. In the example, we added a NAC to triple rule <i>Name2Name</i> preventing the creation of two persons having the same name.
 
 <table>
 <tr>
