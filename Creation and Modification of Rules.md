@@ -147,15 +147,25 @@ Example Rule Age2Nothing, visualisation
 Follow the following steps for creating a rule:
 
 * Create a rule using the context menu of the rule folder (see above).
+
 * Edit the rule according to the description in [Creation and Modification of Graphs](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Graphs)
-* For nodes, attributes or edges, respectively, which should be created, add the <code><++></code> marker. (See subsection below).
 
-<!-- ############################################### -->
-<!-- TODO Continue here -->
-<!-- TODO Add missing screenshots -->
-<!-- ############################################### -->
+* For nodes, attributes or edges, respectively, which should be created, add the <code><++></code> marker (see subsection below).
 
-* ...
+* If you need negative application conditions (NACs), add the number of desired NACs and edit each NAC according to the description in [Creation and Modification of Graphs](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Graphs). Afterwards, add mappings from the rule to the NAC (see subsection below).
+
+* If desired, add a parameter. In the rule, you can use the parameter in assigning its name to an attribute value. An example is illustrated in the following image, where the parameter <code>in_name</code> is used in triple rule <code>Name2Name</code>.<br />
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Example_Parameter.png" alt="Example Parameter in_name in Rule Name2Name">
+
+* If you need an attribute condition, add one using JavaScript syntax. For an example see the following screenshot. An attribute condition can be entered in the following ways:
+  * Enter the attribute condition directly after creating the condition, or click on the attribute condition and press F2.
+  * Enter the attribute condition in the _Properties_ view of the attribute condition element. To open this view, click on the condition and go to tab "Properties". (In case this view is not open, go to Eclipse -> Window -> Show View -> Properties). In the Properties view, the following information can be entered:
+    * <code>name</code> - name of the condition (String, optional)
+    * <code>description</code> - detailed description of a condition (String, optional)
+    * <code>conditionText</code> - attribute condition using JavaScript notation (mandatory)
+
+  <br />
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Example_AttributeCondition.png" alt="Example Attribute Condition a!=0 in Rule Age2Nothing">
 
 ### Special operations for editing triple rules
 
