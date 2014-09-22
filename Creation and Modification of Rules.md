@@ -150,9 +150,9 @@ Follow the following steps for creating a rule:
 
 * Edit the rule according to the description in [Creation and Modification of Graphs](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Graphs)
 
-* For nodes, attributes or edges, respectively, which should be created, add the <code><++></code> marker (see subsection below).
+* For nodes, attributes or edges, respectively, which should be created, add the <code><++></code> marker ([see subsection below](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Rules#special-operations-for-editing-triple-rules)).
 
-* If you need negative application conditions (NACs), add the number of desired NACs and edit each NAC according to the description in [Creation and Modification of Graphs](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Graphs). Afterwards, add mappings from the rule to the NAC (see subsection below).
+* If you need negative application conditions (NACs), add the number of desired NACs and edit each NAC according to the description in [Creation and Modification of Graphs](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Graphs). Afterwards, add mappings from the rule to the NAC ([see subsection below](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Rules#special-operations-for-editing-triple-rules)).
 
 * If desired, add a parameter. In the rule, you can use the parameter in assigning its name to an attribute value. An example is illustrated in the following image, where the parameter <code>in_name</code> is used in triple rule <code>Name2Name</code>.<br />
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Example_Parameter.png" alt="Example Parameter in_name in Rule Name2Name">
@@ -169,9 +169,51 @@ Follow the following steps for creating a rule:
 
 ### Special operations for editing triple rules
 
-* <++> marker
-* mappings
+In the palette, there are two entries for editing triple rules: one option for adding <++>-marker and one for adding mappings.
 
-UNDER CONSTRUCTION...
+<p>
+<table>
+       <tr>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Marking_Button.png" alt="Palette Entry for Marking Rule Elements with <++>"></td>
+           <td>Palette Entry for Marking Rule Elements with <++></td>   
+           <td>In order to mark nodes, attributes or edges, respectively, which should be added by this rule, use the <code>++</code> option from the _Palette_.
+           </td>
+       </tr>
+
+       <tr>
+           <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Mapping_Button.png" alt="Palette Entry for Mapping between NAC and Rule"></td>
+           <td>Palette Entry for Mapping between NAC and Rule</td>   
+           <td>If a triple rule has (one or more) NACs, mappings are often necessary between nodes of the rule and nodes in the NAC(s) of the triple rule. For that select the mapping option from the _Palette_. Then, the mapping can be added according to the example shown in the following images.
+
+<table>
+<tr>
+<td>
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Example_Mapping1.png" alt="Example Mapping Part 1">
+</td>
+<td>
+Start with the mapping in a node in the triple rule.
+</td>
+</tr>
+<tr>
+<td>
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Example_Mapping2.png" alt="Example Mapping Part 2">
+</td>
+<td>
+Finalize the mapping in clicking on the corresponding node in the NAC.
+</td>
+</tr>
+<tr>
+<td>
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Example_Mapping3.png" alt="Example Mapping Part 3">
+</td>
+<td>
+After finishing the mapping, numbers are added indicating which nodes are mapped with each other.
+</td>
+</tr>
+</table>
+           </td>    
+       </tr>
+</table>
+</p>
 
 
