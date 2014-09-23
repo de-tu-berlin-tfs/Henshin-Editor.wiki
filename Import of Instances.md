@@ -2,8 +2,6 @@
 
 In HenshinTGG it is possible to import instance graphs typed over the source, the target model or the whole triple type graph (source <- correspondence -> target). 
 
-<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Import_Instance_TreeView.png" alt="Context Menu of the Graph Folder in Tree View">
-
 <table>
 <tr>
 <td>
@@ -13,15 +11,24 @@ In HenshinTGG it is possible to import instance graphs typed over the source, th
 Import Instance Button
 </td>
 <td>
-In the context menu of the folder <i>Graphs</i> in the tree view, the button "Import an Instance Model" is available. After clicking the button, a dialog (see figure) will open in which you browse to the instance xmi file.
-<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Import_Instance_Dialog.png" alt="Import Instance Dialog">
+To import instances from an external file, select this option from the context menu of the folder <i>Graphs</i>. (For a detailed description see below.)
 </td>
 </tr>
 </table>
 
-## Example Person2Person: import instance on the source component
+## Effect
 
-The following example illustrates the import of instances.
+In the context menu of the folder <i>Graphs</i> in the tree view, the button "Import an Instance Model" is available. 
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Import_Instance_TreeView.png" alt="Context Menu of the Graph Folder in Tree View">
 
-## Example Person2Person: import instance on the target component
+After clicking the button, the following dialog will open in which you have to browse to the instance XMI file.
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Import_Instance_Dialog.png" alt="Import Instance Dialog">
+
+After selecting a valid XMI file, it will be imported a a graph. The XMI file is valid if it can be typed over the source, target or the whole triple type graph. In the following we illustrate two examples.
+
+### Example Person2Person: Import Instance on the Source Component
+
+
+
+### Example Person2Person: Import Instance on the Target Component
 
