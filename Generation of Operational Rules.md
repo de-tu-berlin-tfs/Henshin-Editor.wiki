@@ -11,10 +11,10 @@ They can be generated using the context menu of each triple rule or of the tripl
 <table>
 <tr>
 <td>
-<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/RuleFolder_in_TreeView.png" alt="Context Menu of the RuleFolder in Tree View">
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Generate_Operational_RuleFolder_in_TreeView.png" alt="Context Menu of the RuleFolder in Tree View">
 </td>
 <td>
-<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_in_TreeView.png" alt="Context Menu of a Rule in Tree View">
+<img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Generate_Operational_SingleRule_in_TreeView.png" alt="Context Menu of a Rule in Tree View">
 </td>
 </tr>
 <tr>
