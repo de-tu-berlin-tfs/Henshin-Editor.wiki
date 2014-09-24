@@ -11,7 +11,7 @@ In the tree view of HenshinTGG are five kinds of rule folders:
 * CCRuleFolder containing consistency checking rules (CC) 
 * ITRuleFolder containing integration rules (IT) 
 
-In the following, we describe the creation of triple rules. Note: In general, FT, BT, CC and IT rules will be generated. They can be modified similar to triple rules, but the modification is restricted.
+Now, we describe the creation of triple rules. Note: In general, FT, BT, CC and IT rules will be generated. They can be modified similar to triple rules, but the modification is restricted.
 
 In the context menu of the "RuleFolder" there are the following options for the creation of rules and the creation and modification of rule folders.
 
@@ -119,7 +119,17 @@ In the context menu of each rule there are the following options for the creatio
        <tr>
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Rule_AttrCond.png" alt="Context Menu Button for Creating an Attribute Condition"></td>
            <td>Context Menu Button for Creating an Attribute Condition</td>   
-           <td>Rule can be equipped with attribute conditions. For that, click on the rule and select this option from the context menu. In HenshinTGG attribute conditions follow the syntax of JavaScript. The following images illustrate an example. The first image shows the rule in the tree view. The second image in the visual editor. Rule <code>Age2Nothing</code> has one attribute <code>a</code> which is used as parameter for attribute <code>age</code>. The attribute condition <code>a!=0</code> means that the rule will be applied to nodes where the age is set to a value that is not 0.
+           <td>Rule can be equipped with attribute conditions. For that, click on the rule and select this option from the context menu. In HenshinTGG attribute conditions follow the syntax of JavaScript. An example is presented below.
+           </td>    
+       </tr>
+
+</table>
+</p>
+<br />
+
+### Example for Adding an Attribute Condition
+
+The following images illustrate an example for adding an attribute condition. The first image shows the rule in the tree view. The second image in the visual editor. Rule <code>Age2Nothing</code> has one attribute <code>a</code> which is used as parameter for attribute <code>age</code>. The attribute condition <code>a!=0</code> means that the rule will be applied to nodes where the age is set to a value that is not 0.
 <br />
 <table>
 <tr><td>
@@ -135,29 +145,23 @@ Example Rule Age2Nothing, tree view
 Example Rule Age2Nothing, visualisation
 </td></tr>
 </table>
-           </td>    
-       </tr>
-
-</table>
-</p>
-<br />
 
 ## Workflow for Creating a Rule
 
 Follow the following steps for creating a rule:
 
-* Create a rule using the context menu of the rule folder (see above).
+* <b>Create</b> a rule using the context menu of the rule folder (see above).
 
-* Edit the rule according to the description in [Creation and Modification of Graphs](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Graphs)
+* <b>Edit</b> the rule according to the description in [Creation and Modification of Graphs](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Graphs)
 
-* For nodes, attributes or edges, respectively, which should be created, add the <code><++></code> marker ([see subsection below](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Rules#special-operations-for-editing-triple-rules)).
+* For nodes, attributes or edges, respectively, which should be created, add the <code><++></code> <b>marker</b> ([see subsection below](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Rules#special-operations-for-editing-triple-rules)).
 
-* If you need negative application conditions (NACs), add the number of desired NACs and edit each NAC according to the description in [Creation and Modification of Graphs](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Graphs). Afterwards, add mappings from the rule to the NAC ([see subsection below](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Rules#special-operations-for-editing-triple-rules)).
+* If you need <b>negative application conditions (NACs)</b>, add the number of desired NACs and edit each NAC according to the description in [Creation and Modification of Graphs](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Graphs). Afterwards, add mappings from the rule to the NAC ([see subsection below](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Rules#special-operations-for-editing-triple-rules)).
 
-* If desired, add a parameter. In the rule, you can use the parameter in assigning its name to an attribute value. An example is illustrated in the following image, where the parameter <code>in_name</code> is used in triple rule <i>Name2Name</i>.<br />
+* If desired, add a <b>parameter</b>. In the rule, you can use the parameter in assigning its name to an attribute value. An example is illustrated in the following image, where the parameter <code>in_name</code> is used in triple rule <i>Name2Name</i>.<br />
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Example_Parameter.png" alt="Example Parameter in_name in Rule Name2Name">
 
-* If you need an attribute condition, add one using JavaScript syntax. For an example see the following screenshot. An attribute condition can be entered in the following ways:
+* If you need an <b>attribute condition</b>, add one using JavaScript syntax. For an example see the following screenshot. An attribute condition can be entered in the following ways:
   * Enter the attribute condition directly after creating the condition, or click on the attribute condition and press F2.
   * Enter the attribute condition in the <i>Properties</i> view of the attribute condition element. To open this view, click on the condition and go to tab "Properties". (In case this view is not open, go to Eclipse -> Window -> Show View -> Properties). In the Properties view, the following information can be entered:
     * <code>name</code> - name of the condition (String, optional)
@@ -183,7 +187,15 @@ In the palette, there are two entries for editing triple rules: one option for a
        <tr>
            <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Mapping_Button.png" alt="Palette Entry for Mapping between NAC and Rule"></td>
            <td>Palette Entry for Mapping between NAC and Rule</td>   
-           <td>If a triple rule has (one or more) NACs, mappings are often necessary between nodes of the rule and nodes in the NAC(s) of the triple rule. For that select the mapping option from the <i>Palette</i>. Then, the mapping can be added according to the example shown in the following images. In the example, we added a NAC to triple rule <i>Name2Name</i> preventing the creation of two persons having the same name.
+           <td>If a triple rule has (one or more) NACs, mappings are often necessary between nodes of the rule and nodes in the NAC(s) of the triple rule. For that select the mapping option from the <i>Palette</i>. Then, the mapping can be added according to the example shown in the following images.
+            </td>    
+       </tr>
+</table>
+</p>
+
+### Example for Mapping
+
+In the example, we added a NAC to triple rule <i>Name2Name</i> preventing the creation of two persons having the same name.
 
 <table>
 <tr>
@@ -211,9 +223,4 @@ After finishing the mapping, numbers are added indicating which nodes are mapped
 </td>
 </tr>
 </table>
-           </td>    
-       </tr>
-</table>
-</p>
-
 
