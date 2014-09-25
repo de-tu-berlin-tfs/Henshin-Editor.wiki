@@ -1,4 +1,9 @@
-The manual is under construction.
+## Running Example
+<ol>
+<li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Running_Example_Person2Person">
+Running Example Person2Person</a></li>
+</ol>
+
 ## Development
 <ol>
 <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Import-of-Meta-Models">
@@ -29,4 +34,10 @@ Generation of Operational Rules</a></li>
          <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Delta-Based-Backward-Propagation"> Delta Based Backward Propagation</a></li>
      </ul>
 </li>
+</ol>
+
+## Install HenshinTGG
+<ol>
+<li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Install_HenshinTGG">
+Install HenshinTGG</a></li>
 </ol>
