@@ -51,6 +51,6 @@ The following triple rule <code>Name2Name</code> uses an exiting <code>Person</c
 
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Running_Example_Name2Name.PNG" alt="Rule Name2Name">
 
-The triple rule <code>Age2Nothing</code> adds an attribute <code>age</code> to a <code>Person</code> in the source domain. The target domain stays unchanged because this attribute is not available as defined by the target meta model ([see section Meta Models](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Creation-and-Modification-of-Rules#special-operations-for-editing-triple-rules))).
+The triple rule <code>Age2Nothing</code> adds an attribute <code>age</code> to a <code>Person</code> in the source domain. The target domain stays unchanged because this attribute is not available as defined by the target meta model ([see section Meta Models](https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Running-Example-Person2Person#meta-models)).
 
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Running_Example_Age2Nothing.PNG" alt="Rule Age2Nothing">
