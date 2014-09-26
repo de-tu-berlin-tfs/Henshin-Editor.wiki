@@ -1,8 +1,8 @@
 ## Running Example
-<ol>
+<ul>
 <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Running_Example_Person2Person">
 Running Example Person2Person</a></li>
-</ol>
+</ul>
 
 ## Development
 <ol>
@@ -37,7 +37,7 @@ Generation of Operational Rules</a></li>
 </ol>
 
 ## Install HenshinTGG
-<ol>
+<ul>
 <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Install_HenshinTGG">
 Install HenshinTGG</a></li>
-</ol>
+</ul>
