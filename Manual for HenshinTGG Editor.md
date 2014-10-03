@@ -1,7 +1,9 @@
-## Running Example
+## Examples
 <ul>
 <li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/Running_Example_Person2Person">
 Running Example Person2Person</a></li>
+<li><a href="https://github.com/de-tu-berlin-tfs/Henshin-Editor/wiki/TGG_Examples">
+Examples in package "de.tub.tfs.henshin.tgg.examples"</a></li>
 </ul>
 
 ## Development
