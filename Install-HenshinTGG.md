@@ -33,6 +33,26 @@ In case errors occur during build:
 * Problems during build can often be solved in cleaning all projects and rebuilding them: Project -> Clean... -> Select option "Clean all projects" -> OK, A rebuild will be started automatically after clean operation is finished
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Install_Clean.PNG" alt="Dialog for Cleaning Projects">
 
+* Problem: _Access Restriction_
+  * _Cause_: The default Java version of the corresponding project is set to a version which is not installed on the machine.
+  * _Solution_: Reset the default Java version used in this project.
+  * _How to do this?_: 
+
+<table border="1">
+  <tr>
+    <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/JRESystemLibrary1.png" alt="JRE System Library Screenshot 1"></td>
+    <td>Go to the corresponding project -> right click on the entry "JRE System Library" -> Select "Build Path" -> "Select "Configure Build Path"</td>
+  </tr>
+  <tr>
+    <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/JRESystemLibrary2.png" alt="JRE System Library Screenshot 2"></td>
+    <td>In the following dialog select the "JRE System Library" entry and click on the button "Edit..."</td>
+  </tr>
+  <tr>
+    <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/JRESystemLibrary3.png" alt="JRE System Library Screenshot 3"></td>
+    <td>In the next dialog select an "Alternate JRE" (you can also choose one in clicking the button "Installed JREs..."</td>
+  </tr>
+</table>
+
 ## Use HenshinTGG:
 * After build: Go to Run -> Run as Eclipse Application
 * A new HenshinTGG instance will open
