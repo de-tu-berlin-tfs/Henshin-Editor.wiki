@@ -41,14 +41,17 @@ In case errors occur during build:
 <table border="1">
   <tr>
     <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/JRESystemLibrary1.png" alt="JRE System Library Screenshot 1"></td>
+  </tr><tr>
     <td>Go to the corresponding project -> right click on the entry "JRE System Library" -> Select "Build Path" -> "Select "Configure Build Path"</td>
   </tr>
   <tr>
     <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/JRESystemLibrary2.png" alt="JRE System Library Screenshot 2"></td>
+  </tr><tr>
     <td>In the following dialog select the "JRE System Library" entry and click on the button "Edit..."</td>
   </tr>
   <tr>
     <td width="100px"><img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/JRESystemLibrary3.png" alt="JRE System Library Screenshot 3"></td>
+  </tr><tr>
     <td>In the next dialog select an "Alternate JRE" (you can also choose one in clicking the button "Installed JREs..."</td>
   </tr>
 </table>
