@@ -3,10 +3,16 @@
 ## Install Eclipse
 
 * Install Eclipse Modeling Tools (current version: [Eclipse Modeling Tools Luna](http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/lunar))
+
 * Install GIT-plugin in Eclipse (if not already available in your Eclipse version; Eclipse Luna contains EGit):
   * Goto Help -> Install New Software -> In the following dialog add this URL in the "Work with" field: http://download.eclipse.org/egit/updates -> Install EGit
 
 <img src="https://github.com/de-tu-berlin-tfs/Henshin-Editor/blob/gh-pages/images/henshinTGGManual/Install_EGIT.PNG" alt="Install New Software Dialog">
+
+* Install Zest (similar to the installation of git, Eclipse update site: http://download.eclipse.org/tools/gef/updates/releases/) 
+
+* _Optional:_ Install Xtext, in case you want to execute examples (similar to the installation of git, Eclipse update site: http://download.eclipse.org/modeling/tmf/xtext/updates/composite/releases/) 
+
 
 ## Install HenshinTGG
 
