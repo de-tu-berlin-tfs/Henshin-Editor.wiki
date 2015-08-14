@@ -3,8 +3,8 @@
 <ul>
     <li>
         <p>
-           Frank Hermann, Nico Nachtigall, Benjamin Braatz, Thomas Engel: 
-           <a href="http://scholar.google.lu/citations?view_op=view_citation&hl=en&user=tygGKvsAAAAJ&cstart=20&pagesize=80&citation_for_view=tygGKvsAAAAJ:geHnlv5EZngC"> Solving the FIXML2Code-case study with HenshinTGG.</a> In: Preliminary preproceedings of TTC 2014.
+           Frank Hermann, Nico Nachtigall, Benjamin Braatz, Thomas Engel, Susann Gottmann: 
+           <a href="http://ceur-ws.org/Vol-1305/ttc14.pdf#page=38"> Solving the FIXML2Code-case study with HenshinTGG.</a> In: Proc. of the 7th Transformation Tool Contest 2014 (TTC 2014). CEUR-WS.org, Vol. 1305, ISSN 1613-0073, 2014.
          </p>
      </li>
      <li>
@@ -19,7 +19,7 @@
          <p>
             Anthony Anjorin, Alcino Cunha, Holger Giese, Frank Hermann, Arend Rensink, Andy
             Schürr:<a href="http://scholar.google.lu/citations?view_op=view_citation&hl=en&user=tygGKvsAAAAJ&cstart=20&pagesize=80&citation_for_view=tygGKvsAAAAJ:VOx2b1Wkg3QC"> BenchmarX.</a> In: Proc. Int. Workshop on Bidirectional Transformations 2014 (BX 2014).
-CEUR-WS.org, 2014.
+CEUR-WS.org, Vol. 1133, ISSN 1613-0073, 2014.
          </p>
     </li>
     <li>
